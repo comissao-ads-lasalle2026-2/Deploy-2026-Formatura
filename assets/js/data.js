@@ -11,9 +11,9 @@ const GRADUATION_DATA = {
     semestre: "2026/2",
     grupoWhats: "TI + ENGENHARIAS 2026/2 - standart com quadro",
     pacoteEscolhido: "Standard com Quadro (R$ 1.200,00)",
-    ultimaAtualizacao: "19/11/2026 às 11:15",
-    contagemRegressivaAlvo: "2026-11-20T23:59:59-03:00", // Próximo evento crítico: Encerramento da Votação dos Pais
-    contagemRegressivaTitulo: "Contagem Regressiva: Encerramento da Votação do Vídeo dos Pais (20/11 às 23h59)",
+    ultimaAtualizacao: "30/11/2026 às 10:45",
+    contagemRegressivaAlvo: "2026-12-12T09:00:00-03:00", // Próximo evento crítico: Prova de Togas Oficial
+    contagemRegressivaTitulo: "Contagem Regressiva: Prova de Togas no Campus Unilasalle (12/12 às 09h)",
     
     // Conexão oficial com a Planilha de Votações no Google Drive (Google Apps Script)
     // Audita voto único por matrícula e consolida o placar em tempo real:
@@ -31,30 +31,39 @@ const GRADUATION_DATA = {
   // Alertas urgentes exibidos no topo da página
   avisosUrgentes: [
     {
-      id: "urgente-votacao",
-      tipo: "danger", // danger, warning, info
-      badge: "VOTAÇÃO ABERTA • ENCERRA 20/11",
-      titulo: "Vídeo de Homenagem: Cartaz Lidera por 4 a 3 no Placar Geral da Solenidade!",
-      descricao: "Com os votos dos outros cursos de Engenharias e TI, o Modelo Cartaz está vencendo por 4 a 3. O posicionamento de ADS definirá a escolha oficial da nossa formatura. Registre seu voto!",
-      linkAcao: "#votacao",
-      textoAcao: "Votar Agora na Enquete"
+      id: "urgente-togas",
+      tipo: "warning", // danger, warning, info
+      badge: "PRÓXIMO MARCO • SÁBADO 12/12",
+      titulo: "Prova de Togas no Campus: Chegada às 09h, Calçados Pretos e Regras de Convidados",
+      descricao: "Programem-se para o primeiro horário (09h00). Os formandos devem trajar calça e calçado pretos (para não destoar da toga). Permitidos até 8 convidados (crianças até 3 anos NÃO contam). Proibida a entrada de animais no campus.",
+      linkAcao: "#midia",
+      textoAcao: "Ver Regras da Toga"
     },
     {
-      id: "concluido-apitaco",
+      id: "vitoria-arvore",
       tipo: "info",
-      badge: "REALIZADO EM 16/11",
-      titulo: "Apitaço Oficial de ADS Realizado com Sucesso!",
-      descricao: "A turma esteve reunida na Sala Google e entregou os convites oficiais para o Paraninfo Prof. Mozart Lemos e a Homenageada Tutora Priscila Gonçalves.",
-      linkAcao: "#apitaco",
-      textoAcao: "Ver Homenageados"
+      badge: "RESULTADO OFICIAL • 21 x 12",
+      titulo: "Vídeo de Homenagem: Modelo Árvore (Digital) Venceu na Solenidade!",
+      descricao: "Confirmado pela SP Produtora: o Modelo Árvore venceu na contagem individual. NENHUM formando precisará confeccionar ou levar cartaz A3 no dia 12/12. O envio das fotos em JPG será feito pelo portal até 24/01/2027.",
+      linkAcao: "#votacao",
+      textoAcao: "Ver Resultado Oficial"
+    },
+    {
+      id: "aviso-sistema-sp",
+      tipo: "info",
+      badge: "AVISO IMPORTANTE • PORTAL SP",
+      titulo: "Desconsiderar Cobrança de R$ 0,01 no Portal da SP Produtora",
+      descricao: "A produtora esclareceu que qualquer valor de R$ 0,01 exibido no auto-cadastro deve ser ignorado. O pacote já foi pago diretamente com a Unilasalle via CASA. O portal serve apenas para upload de fotos e músicas.",
+      linkAcao: "#faq",
+      textoAcao: "Ver Orientações"
     }
   ],
 
   // Destaques e estatísticas rápidas
   estatisticas: [
     { label: "Pacote ADS Fechado", valor: "Standard c/ Quadro", detalhe: "R$ 1.200,00" },
-    { label: "Próximo Marco", valor: "Votação dos Pais", detalhe: "Encerra 20/11 (Sexta)" },
-    { label: "Prova de Togas", valor: "12/12 Manhã", detalhe: "A partir das 09h" },
+    { label: "Próximo Marco", valor: "Prova de Togas", detalhe: "12/12 a partir das 09h" },
+    { label: "Vídeo Homenagem", valor: "Árvore Digital", detalhe: "Venceu por 21 a 12" },
     { label: "Colação de Grau", valor: "06/03 às 15h", detalhe: "Ensaio: 03/03 às 19h" }
   ],
 
@@ -142,10 +151,10 @@ const GRADUATION_DATA = {
       id: 3,
       titulo: "Votação do Modelo do Vídeo de Homenagem",
       data: "13/11 a 20/11/2026",
-      hora: "Encerra 20/11 às 23h59",
-      status: "atual",
-      badge: "URGENTE • ATÉ 20/11",
-      resumo: "Consenso entre os cursos para escolha entre Modelo Árvore (Digital) vs Modelo Cartaz (Presencial na Prova de Togas).",
+      hora: "Encerrada em 20/11",
+      status: "concluido",
+      badge: "Concluído (Árvore Venceu)",
+      resumo: "Consenso oficial da solenidade: Modelo Árvore (100% Digital) venceu por 21 a 12. Fotos serão enviadas no portal até 24/01/2027.",
       focoAds: true
     },
     {
@@ -162,10 +171,10 @@ const GRADUATION_DATA = {
       id: 5,
       titulo: "Prova do ENADE",
       data: "29/11/2026",
-      hora: "Dia todo",
-      status: "futuro",
-      badge: "Acadêmico",
-      resumo: "Atenção formandos convocados para o Exame Nacional de Desempenho dos Estudantes.",
+      hora: "13:00",
+      status: "concluido",
+      badge: "Concluído",
+      resumo: "Exame Nacional de Desempenho dos Estudantes realizado pelos formandos de ADS convocados no campus.",
       focoAds: true
     },
     {
@@ -173,10 +182,10 @@ const GRADUATION_DATA = {
       titulo: "Prova de Togas Oficial",
       data: "12/12/2026",
       hora: "A partir das 09:00 (Manhã)",
-      status: "futuro",
-      badge: "Marco Oficial",
-      resumo: "Sessão oficial com a SP Produtora no campus. Fotos individuais, turma e com professores.",
-      focoAds: false
+      status: "atual",
+      badge: "PRÓXIMO MARCO • 12/12",
+      resumo: "Sessão oficial com a SP Produtora no campus. Chegar às 09h00 com calça e calçado pretos. Até 8 convidados (crianças até 3 anos não contam). Proibida a entrada de pets no campus.",
+      focoAds: true
     },
     {
       id: 7,
@@ -249,26 +258,34 @@ const GRADUATION_DATA = {
 
   // Votação do vídeo dos familiares
   votacaoVideo: {
-    prazo: "Até dia 20/11/2026 (Definição pela manhã de 21/11)",
+    prazo: "Encerrada em 20/11/2026 (Confirmado Oficialmente em 25/11)",
     tipoDecisao: "Consenso geral entre todos os cursos da nossa solenidade (TI + Engenharias)",
+    vencedorOficial: "Modelo Árvore Genealógica (100% Digital)",
+    statusEncerramento: "ENCERRADA • VENCEDOR DEFINIDO",
     placarGeralSolenidade: {
-      atualizadoEm: "19/11/2026 às 10:07 (Chat Oficial WhatsApp)",
-      totalCursosVotantes: 8,
-      status: "Disputa acirrada entre as turmas: Modelo Cartaz lidera por 4 a 3. O voto de ADS definirá se teremos empate ou vitória do Cartaz!",
-      arvore: [
-        "Engenharia de Produção",
-        "Engenharia Mecânica",
-        "Engenharia Elétrica"
-      ],
-      cartaz: [
-        "Gestão de TI",
-        "Ciência de Dados",
-        "Ciência da Computação",
-        "Engenharia Civil"
-      ],
-      pendente: [
-        "Análise e Desenvolvimento de Sistemas (ADS)"
-      ]
+      atualizadoEm: "25/11/2026 (Confirmação Oficial da SP Produtora no WhatsApp)",
+      totalVotosIndividuais: 33,
+      status: "🏆 O MODELO ÁRVORE (100% DIGITAL) VENCEU POR 21 A 12! Nenhum formando precisará confeccionar ou levar cartaz A3 no dia da Prova de Togas (12/12). A montagem será inteiramente digital no telão com as fotos enviadas pelo portal até 24/01/2027.",
+      placarVotos: {
+        arvoreTotal: 21,
+        cartazTotal: 12
+      },
+      detalheCursos: {
+        arvore: [
+          "Engenharia de Produção (13 votos)",
+          "Análise e Desenvolvimento de Sistemas - ADS (3 votos)",
+          "Engenharia Mecânica (3 votos)",
+          "Engenharia Elétrica (1 voto)",
+          "Ciência da Computação (1 voto)"
+        ],
+        cartaz: [
+          "Ciência da Computação (4 votos)",
+          "Engenharia Civil (3 votos)",
+          "Ciência de Dados (2 votos)",
+          "Análise e Desenvolvimento de Sistemas - ADS (2 votos)",
+          "Gestão de TI (1 voto)"
+        ]
+      }
     },
     opcoes: [
       {
@@ -326,9 +343,14 @@ const GRADUATION_DATA = {
   // Prova de Togas e Regras de Fotógrafo Particular
   provaToga: {
     data: "12 de Dezembro de 2026 (Sábado de Manhã)",
-    horario: "A partir das 09h00",
-    convidadosCampus: "Até 8 pessoas permitidas no campus",
+    horario: "A partir das 09h00 (Programar-se para o primeiro horário)",
+    orientacaoHorario: "A Unilasalle orienta que todos se programem para o primeiro horário (09h00). Na semana do evento será enviada a grade com os minutos exatos de cada turma.",
+    convidadosCampus: "Até 8 pessoas permitidas no campus (Crianças de até 3 anos NÃO contam)",
     localCampus: "Campus Unilasalle - Canoas/RS (PROIBIDA a entrada de animais/pets no campus)",
+    vestimentaRecomendada: {
+      formando: "Calça e calçado pretos fechados (para harmonia visual com a toga). Quem for participar da foto de camiseta pós-toga deve levar a camiseta da turma (ou cor lisa combinada). Quem não for participar pode usar roupa leve por baixo da toga devido ao calor.",
+      familiares: "Traje livre dentro do estilo da família (tons neutros, preto/branco ou esporte fino leve)."
+    },
     familyDayEstudio: {
       duracao: "1 hora de ensaio",
       local: "Estúdio SP Produtora — Rua Silva Jardim, 151, Bairro Bela Vista, Porto Alegre/RS",
@@ -377,6 +399,61 @@ const GRADUATION_DATA = {
 
   // Feed de Atualizações (extraído do chat do WhatsApp com contexto e data)
   atualizacoesMural: [
+    {
+      id: "att-3011-vestimenta",
+      data: "30/11/2026",
+      hora: "09:20",
+      autor: "Paola (SP Produtora)",
+      tag: "Produtora",
+      titulo: "Vestimenta na Prova de Togas: Calçado e Calça Pretos e Camisetas de Turma",
+      conteudo: "A produtora orientou que os formandos usem calça e calçado pretos para harmonia com a toga. Quem for tirar foto de camiseta pós-toga deve levar a camiseta do curso (ou cor lisa combinada). Quem não for fazer foto de camiseta pode usar roupa leve por baixo da toga. Para familiares a vestimenta é livre. Crianças de até 3 anos não contam no limite de 8 convidados.",
+      linkWhats: "#midia",
+      relevanteAds: true
+    },
+    {
+      id: "att-2511-vitoria-arvore",
+      data: "25/11/2026",
+      hora: "11:59",
+      autor: "Paola (SP Produtora)",
+      tag: "Votação",
+      titulo: "Confirmação Oficial da Produtora: Vídeo Modelo Árvore Venceu na Solenidade!",
+      conteudo: "A representante da SP Produtora (Paola) confirmou a definição do Modelo Árvore Genealógica (100% Digital) para toda a solenidade. Alívio geral: nenhum aluno precisará confeccionar ou carregar cartaz A3 no dia da Prova de Togas. Cada formando subirá suas fotos em JPG até 24/01/2027.",
+      linkWhats: "#votacao",
+      relevanteAds: true
+    },
+    {
+      id: "att-2411-taxa-sistema",
+      data: "24/11/2026",
+      hora: "16:50",
+      autor: "Paola (SP Produtora)",
+      tag: "Produtora",
+      titulo: "Desconsiderar Cobrança de R$ 0,01 no Portal da SP Produtora",
+      conteudo: "Alunos relataram a exibição de um valor de R$ 0,01 ao acessar o link de auto-cadastro da turma. A produtora esclareceu: 'Apenas desconsiderem! É tudo direto com o LaSalle, exceto quem adquire algum produto extra. A importância do sistema é para upload das mídias'.",
+      linkWhats: "#faq",
+      relevanteAds: true
+    },
+    {
+      id: "att-2311-familyday",
+      data: "23/11/2026",
+      hora: "11:06",
+      autor: "Estúdio SP Produtora",
+      tag: "Produtora",
+      titulo: "Divulgação do WhatsApp Direto para Agendamento do Family Day",
+      conteudo: "Disponibilizado o contato oficial para agendamento do ensaio de 1 hora com família (até 10 pessoas) e 1 pet no estúdio da produtora em Porto Alegre: WhatsApp (51) 98210-0021.",
+      linkWhats: "#contatos",
+      relevanteAds: true
+    },
+    {
+      id: "att-2311-placar-final",
+      data: "23/11/2026",
+      hora: "10:50",
+      autor: "Comissão Geral Solenidade",
+      tag: "Votação",
+      titulo: "Contagem Individual de Votos: Árvore Vence por 21 a 12!",
+      conteudo: "Após empate de cursos (4 a 4), a produtora solicitou a contagem individual de votos de cada turma. Com a união de ADS (3 a 2), Eng. Produção (13 a 0), Eng. Mecânica (3 a 0) e Eng. Elétrica (1 a 0), o Modelo Árvore somou 21 votos contra 12 do Cartaz, consagrando-se vencedor.",
+      linkWhats: "#votacao",
+      relevanteAds: true
+    },
     {
       id: "att-1911-votacao",
       data: "19/11/2026",
@@ -469,6 +546,22 @@ const GRADUATION_DATA = {
 
   // Perguntas Frequentes (FAQ)
   faq: [
+    {
+      pergunta: "Preciso pagar o valor de R$ 0,01 que aparece no portal da SP Produtora?",
+      resposta: "NÃO! A representante oficial da SP Produtora (Paola) esclareceu expressamente no WhatsApp: desconsidere qualquer cobrança de R$ 0,01 no sistema. O valor da formatura é quitado diretamente com a Unilasalle via CASA. O portal da SP serve unicamente para upload das mídias (músicas/fotos) e consulta do material posteriormente."
+    },
+    {
+      pergunta: "Qual a vestimenta recomendada para os formandos e familiares na Prova de Togas (12/12)?",
+      resposta: "Para os formandos: calça e calçado pretos fechados (para manter a harmonia visual por baixo da toga). Caso a turma vá fazer fotos de camiseta pós-toga, ir com a camiseta do curso (ou camiseta lisa de mesma cor). Quem não for fazer foto de camiseta pode usar roupa leve por baixo da toga devido ao calor. Para os familiares: traje livre dentro do estilo da família (tons neutros, preto/branco ou esporte fino leve)."
+    },
+    {
+      pergunta: "Crianças contam no limite de convidados da Prova de Togas no Campus?",
+      resposta: "Não! Crianças de até 3 anos NÃO contam no limite de até 8 convidados por formando no campus Unilasalle."
+    },
+    {
+      pergunta: "Qual modelo de vídeo de homenagem aos pais venceu na solenidade?",
+      resposta: "O Modelo Árvore Genealógica (100% Digital) venceu oficialmente com 21 votos contra 12 do Modelo Cartaz na contagem individual da nossa solenidade (confirmado em 25/11 pela SP Produtora). Nenhum formando precisará confeccionar ou levar cartaz A3 no dia 12/12. Cada formando fará apenas o upload do mosaico de até 6 fotos em JPG no portal até 24/01/2027."
+    },
     {
       pergunta: "Como faço meu auto-cadastro no sistema da SP Produtora?",
       resposta: "Nossa turma possui um link de auto-cadastro direto e oficial (http://sistema.spprod.com.br/sign/208497d70e1dd38156edd7249f9e70001ade853d). Caso ainda não possua usuário cadastrado no sistema da produtora, clique em 'Criar Conta' (http://sistema.spprod.com.br/signup) antes de acessar o formulário da turma. Se já tiver usuário, basta fazer login normal em http://sistema.spprod.com.br."

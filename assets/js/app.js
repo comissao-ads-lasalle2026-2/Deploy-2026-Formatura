@@ -887,8 +887,8 @@ const CHECKLIST_ITEMS = [
   { id: "c1", title: "Abertura do Requerimento no CASA", desc: "Protocolo de colação de grau registrado no portal acadêmico Unilasalle." },
   { id: "c2", title: "Pacote Oficial da Formatura", desc: "Adesão ao pacote Standard com Quadro (R$ 1.200,00) via financeiro do CASA." },
   { id: "c3", title: "Presença Confirmada no Apitaço ADS", desc: "Segunda-feira (16/11) às 18h30 na Sala Google com apito próprio." },
-  { id: "c4", title: "Voto no Modelo do Vídeo dos Familiares", desc: "Votar entre Modelo Árvore (Digital) vs Modelo Cartaz até dia 20/11." },
-  { id: "c5", title: "Preparação para a Prova de Togas", desc: "Sábado 12/12 pela manhã. Fotos oficiais, de turma e familiares no campus." },
+  { id: "c4", title: "Voto no Modelo do Vídeo dos Familiares", desc: "Encerrada em 20/11 com vitória do Modelo Árvore (100% Digital). Envio de fotos no portal até 24/01." },
+  { id: "c5", title: "Preparação para a Prova de Togas", desc: "Sábado 12/12 a partir das 09h no campus. Calça e calçados pretos. Até 8 convidados (sem pets)." },
   { id: "c6", title: "Música MP3 de Entrada Preparada", desc: "Arquivo MP3 de boa qualidade (160k+) cortado para entrada no palco (~30s)." },
   { id: "c7", title: "Foto Pessoal no Portal do Formando SP", desc: "Upload da foto de infância/família até dia 24/01/2027 no portal da produtora." }
 ];
