@@ -77,8 +77,17 @@ PORTAL INFORMACOES FORMATURA (ADS)/
    - **Vestimenta dos Formandos (Orientações de 30/11):** Calça e calçados pretos fechados (para não destoar da toga). Camiseta do curso (ou lisa combinada) para quem for participar da foto de camiseta pós-toga. Quem não for participar pode ir com roupa leve por baixo da toga devido ao calor.
    - **Vestimenta dos Familiares:** Roupa livre no contexto familiar (tons neutros, preto/branco ou social leve).
    - **Convidados:** Até 8 pessoas no campus. **Crianças de até 3 anos NÃO contam no limite**.
+   - **Horário e Grade por Turma:** A grade com minutos exatos por curso sairá na **semana do evento**. **Orientação oficial da SP Produtora (Paola Vieira):** Todos os formandos e familiares devem se programar para **chegar às 09h00 impreterivelmente**. A variação posterior servirá apenas como margem de folga.
+   - **Salão de Beleza, Barbearia e Maquiagem:** Como é num sábado pela manhã, agendar com antecedência serviços de cabelo, penteado e maquiagem para o primeiro horário do dia (ou barbearia/corte de cabelo na sexta-feira, véspera).
+   - **Deslocamento Metropolitano:** Formandos e familiares vindos de Porto Alegre e demais cidades vizinhas devem calcular tempo extra de trânsito na BR-116 e estacionamento no campus.
+   - **Vestimenta dos Formandos de ADS:**
+     - Calça e calçados **pretos fechados** obrigatórios por baixo da toga.
+     - Roupa leve e fresca sob a toga devido ao calor de dezembro (para quem não fizer foto de camiseta).
+     - **Camisetas de Turma:** Pedidos feitos agora pelo portal **não ficarão prontos a tempo para 12/12** devido ao prazo de confecção. Quem já tem leva para a foto descontraída; quem não tem pode usar roupa neutra.
+   - **Vestimenta dos Familiares e Convidados:** Traje livre dentro do estilo da família (casual elegante, esporte fino, tons neutros, preto/branco ou pilchado tradicional gaúcho).
+   - **Limite de Convidados no Campus:** Até **8 pessoas** por formando. Crianças de até 3 anos **não contam** no limite.
    - **Pets:** Expressamente **proibida a entrada de animais no campus**. Pets são permitidos exclusivamente no estúdio da produtora no Family Day.
-   - **Family Day no Estúdio:** 1 hora de ensaio, até 10 familiares e 1 pet. Agendamento pelo WhatsApp: `(51) 98210-0021`.
+   - **Family Day no Estúdio:** 1 hora de ensaio, até 10 familiares e 1 pet (incluso 5 fotos digitais tratadas). Agendamento pelo WhatsApp: `(51) 98210-0021`.
 
 5. **PRAZO FINAL DE MÍDIAS NO PORTAL DA SP PRODUTORA:**
    - **Data Limite:** **24/01/2027**.
@@ -93,28 +102,7 @@ PORTAL INFORMACOES FORMATURA (ADS)/
    - **Homenageada Escolhida:** Tutora Priscila Gonçalves (Prédio 1, 6º andar).
    - **Traje/Acessórios:** Levar apitos próprios! A produtora levará fantasias e fará a cobertura fotográfica.
 
-2. **ENQUETE: VÍDEO DE HOMENAGEM AOS FAMILIARES:**
-   - **Prazo de Votação da Solenidade:** Até **20/11/2026** (comunicação à produtora dia 21/11).
-   - **Modelo Árvore Genealógica (100% Digital):**
-     - O formando cria mosaico JPG com até 6 fotos e sobe no portal da SP Produtora até 24/01/2027.
-     - *Zero trabalho presencial, não compra papel A3 e não filma no dia das togas.*
-   - **Modelo Cartaz de Fotos (FÍSICO em Folha A3):**
-     - Requer **folha A3 impressa em mãos no dia 12/12** (feita no Canva e impressa em gráfica, ou colagem manual com fotos e caneta).
-     - *Não pode levar apenas no celular.* O formando veste toga e é filmado segurando a folha.
-
-3. **PROVA DE TOGAS NO CAMPUS:**
-   - **Data:** Sábado, **12/12/2026** (período da manhã).
-   - **Convidados:** Até 8 pessoas no campus (ou 10 + 1 pet no estúdio Family Day).
-   - **Fotógrafo Particular:** Permitido apenas com material próprio e sem atrasar o cronograma oficial da turma.
-
-4. **PRAZO FINAL DE MÍDIAS NO PORTAL DO FORMANDO SP:**
-   - **Data Limite:** **24/01/2027**.
-   - **Música MP3:** Até 8MB, 160kbps+, marcando ponto de corte de 30s para a entrada.
-   - **Foto Pessoal:** Upload da foto de infância/família no portal.
-
-5. **COLAÇÃO DE GRAU PRESENCIAL:**
-   - **Período Previsto:** **Março de 2027**.
-   - **Pacote:** Standard com Quadro (R$ 1.200,00).
+---
 
 ---
 

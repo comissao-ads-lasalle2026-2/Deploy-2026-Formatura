@@ -550,7 +550,8 @@ function renderMediaGuide() {
       <p class="guide-desc">Marcado para <strong>${pt ? pt.data : "12/12/2026"}</strong> pela manhã no campus.</p>
       
       <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
-        <p>• <strong>No Campus (12/12):</strong> A partir das 09h00. Até 8 convidados por formando (crianças até 3 anos não contam). <span style="color:var(--accent-rose); font-weight:700;">Animais são PROIBIDOS no campus.</span></p>
+        <p>• <strong>No Campus (12/12 às 09h00):</strong> Programar-se obrigatoriamente para as 09h00. Grade de minutos sai na semana do evento. Até 8 convidados por formando (crianças até 3 anos não contam). <span style="color:var(--accent-rose); font-weight:700;">Animais são PROIBIDOS no campus.</span></p>
+        <p>• <strong>Salão, Barbearia & Maquiagem:</strong> Agendar serviços cedo no sábado (ou barbearia/corte na sexta) para estar no campus pontualmente.</p>
         <p>• <strong>Family Day (Estúdio SP):</strong> Duração de 1 hora, permite até 10 familiares + 01 pet (incluso 5 fotos digitais tratadas).</p>
         <p>• <strong>Local Estúdio:</strong> Rua Silva Jardim, 151 - Bairro Bela Vista (Porto Alegre).</p>
         <p>• <strong>Agendamento:</strong> WhatsApp (51) 98210-0021.</p>
@@ -572,28 +573,37 @@ function renderMediaGuide() {
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path></svg>
       </div>
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem;">
-        <h4 class="guide-title" style="color: var(--accent-amber); margin-bottom:0;">Vestimenta na Prova de Togas (12/12)</h4>
+        <h4 class="guide-title" style="color: var(--accent-amber); margin-bottom:0;">Vestimenta & Preparação (12/12)</h4>
         <span style="background:rgba(245,158,11,0.2); color:var(--accent-amber); font-size:0.75rem; padding:0.15rem 0.5rem; border-radius:var(--radius-sm); font-weight:700;">OFICIAL SP</span>
       </div>
-      <p class="guide-desc">Orientações de roupas para as fotos individuais, coletivas e com familiares.</p>
+      <p class="guide-desc">Orientações de roupas, cuidados estéticos e logística para o sábado pela manhã.</p>
 
       <div style="margin-top:0.75rem; font-size:0.85rem; line-height:1.6; color:var(--text-secondary);">
+        <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-amber); margin-bottom:0.65rem;">
+          <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
+            ⏰ Horário, Salão e Deslocamento:
+          </strong>
+          <p style="margin-bottom:0.25rem;">• <strong>Chegada às 09h00:</strong> Grade exata sai na semana do evento. Todos devem se programar para 09h00 em ponto.</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Salão/Barbearia/Maquiagem:</strong> Agendar cedo no sábado para já chegar pronto no campus.</p>
+          <p style="margin:0;">• <strong>Região Metropolitana:</strong> Calcular trânsito da BR-116 e estacionamento com antecedência.</p>
+        </div>
+
         <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-cyan); margin-bottom:0.65rem;">
           <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
-            🎓 Como os Formandos de ADS devem se vestir:
+            🎓 Formandos de ADS:
           </strong>
-          <p style="margin-bottom:0.25rem;">• <strong>Calça e Calçados:</strong> Preferencialmente <strong>calça e calçados pretos fechados</strong> (para não destoar por baixo da toga nas fotos oficiais de beca).</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Sob a Toga (Calor):</strong> Quem <em>não</em> for tirar foto de camiseta pós-toga pode ir com uma roupa bem leve e fresca por baixo da toga devido ao calor de dezembro.</p>
-          <p style="margin:0;">• <strong>Foto de Camiseta da Turma:</strong> Quem for participar da foto de turma sem toga deve levar a camiseta oficial do curso (ou camiseta de cor lisa combinada com a turma).</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Calça e Calçados:</strong> Preferencialmente pretos fechados sob a toga.</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Sob a Toga:</strong> Roupa leve devido ao calor de dezembro.</p>
+          <p style="margin:0;">• <strong>Camiseta de Turma:</strong> Quem comprar agora pelo portal não receberá a tempo. Quem tiver camiseta leva; quem não tiver vai com roupa neutra sob a toga.</p>
         </div>
 
         <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-emerald);">
           <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
-            👨‍👩‍👧‍👦 Como os Familiares e Convidados devem se vestir:
+            👨‍👩‍👧‍👦 Familiares e Convidados:
           </strong>
-          <p style="margin-bottom:0.25rem;">• <strong>Estilo Livre:</strong> A família pode ir com traje que combine com o estilo próprio (sem exigência rígida: esporte fino, casual elegante, tons neutros, preto/branco ou pilchado tradicional).</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Convidados no Campus:</strong> Até 8 convidados por formando.</p>
-          <p style="margin:0;">• <strong>Crianças:</strong> Crianças de até 3 anos <strong>NÃO contam</strong> no limite de 8 convidados!</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Estilo Livre:</strong> Casual elegante, esporte fino, neutro ou pilchado tradicional.</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Limite no Campus:</strong> Até 8 convidados (crianças até 3 anos não contam).</p>
+          <p style="margin:0;">• <strong>Animais:</strong> Proibidos no campus (permitidos apenas no Family Day do estúdio).</p>
         </div>
       </div>
     </div>

@@ -343,10 +343,17 @@ const GRADUATION_DATA = {
   // Prova de Togas e Regras de Fotógrafo Particular
   provaToga: {
     data: "12 de Dezembro de 2026 (Sábado de Manhã)",
-    horario: "A partir das 09h00 (Programar-se para o primeiro horário)",
-    orientacaoHorario: "A Unilasalle orienta que todos se programem para o primeiro horário (09h00). Na semana do evento será enviada a grade com os minutos exatos de cada turma.",
+    horario: "A partir das 09h00 (Programar-se obrigatoriamente para as 09h00)",
+    orientacaoHorario: "A SP Produtora (Paola Vieira) confirmou em 30/11 que a grade com a divisão de minutos exatos de cada turma só será divulgada na semana do evento. Todos os formandos e familiares devem se programar para chegar impreterivelmente às 09h00. Qualquer horário posterior servirá apenas como margem de folga.",
     convidadosCampus: "Até 8 pessoas permitidas no campus (Crianças de até 3 anos NÃO contam)",
     localCampus: "Campus Unilasalle - Canoas/RS (PROIBIDA a entrada de animais/pets no campus)",
+    organizacaoSabado: {
+      chegadaCampus: "09h00 (Horário base oficial para todos os formandos e familiares)",
+      avisoGrade: "Grade exata por turma sai somente na semana do evento (semana de 07/12 a 12/12).",
+      salaoBarbearia: "Como o evento é sábado pela manhã, agende serviços de salão de beleza, penteado, maquiagem e barbearia para as primeiras horas do dia (ou corte de cabelo/barba na sexta-feira, véspera) para estar no campus pontualmente antes das 09h00.",
+      deslocamentoMetropolitano: "Formandos e familiares de Porto Alegre e demais municípios da Região Metropolitana devem antecipar a saída para absorver trânsito na BR-116 e tempo de estacionamento no campus.",
+      avisoCamisetas: "A SP Produtora alertou que quem comprar camisetas agora pelo portal dificilmente terá o item pronto a tempo para o dia 12/12 devido ao prazo de confecção. Quem não tiver camiseta oficial pode ir com roupa neutra sob a toga ou roupa fresca para o calor de dezembro."
+    },
     vestimentaRecomendada: {
       formando: "Calça e calçado pretos fechados (para harmonia visual com a toga). Quem for participar da foto de camiseta pós-toga deve levar a camiseta da turma (ou cor lisa combinada). Quem não for participar pode usar roupa leve por baixo da toga devido ao calor.",
       familiares: "Traje livre dentro do estilo da família (tons neutros, preto/branco ou esporte fino leve)."
@@ -399,6 +406,28 @@ const GRADUATION_DATA = {
 
   // Feed de Atualizações (extraído do chat do WhatsApp com contexto e data)
   atualizacoesMural: [
+    {
+      id: "att-3011-horarios-salao",
+      data: "30/11/2026",
+      hora: "11:37",
+      autor: "Paola Vieira (SP Produtora)",
+      tag: "Produtora",
+      titulo: "Prova de Togas (12/12): Grade sai na semana do evento; programem-se para chegar às 09h00 (Salão/Barbearia e Deslocamento)",
+      conteudo: "A SP Produtora confirmou que a grade de minutos exatos de cada turma só sai na semana do evento. Para organização de salão de beleza, maquiagem, penteado, barbearia e deslocamento metropolitano no sábado pela manhã, todos os formandos e familiares devem se programar para chegar impreterivelmente às 09h00. O que tiver de variação de horário posterior servirá como margem de folga.",
+      linkWhats: "#midia",
+      relevanteAds: true
+    },
+    {
+      id: "att-3011-camisetas-aviso",
+      data: "30/11/2026",
+      hora: "10:59",
+      autor: "Paola Vieira (SP Produtora)",
+      tag: "Produtora",
+      titulo: "Camisetas do Curso: Pedidos feitos agora pelo portal dificilmente ficarão prontos para 12/12",
+      conteudo: "A produtora alertou que a compra de camisetas no portal tem prazo de confecção e não ficará pronta a tempo para a prova de togas se pedida agora. Quem não tiver camiseta oficial pode ir com roupa neutra sob a toga ou roupa fresca para o calor.",
+      linkWhats: "#midia",
+      relevanteAds: true
+    },
     {
       id: "att-3011-vestimenta",
       data: "30/11/2026",
