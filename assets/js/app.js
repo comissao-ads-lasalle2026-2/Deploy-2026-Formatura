@@ -534,7 +534,7 @@ function renderMediaGuide() {
       <p class="guide-desc">Marcado para <strong>${pt ? pt.data : "12/12/2026"}</strong> pela manhã no campus.</p>
       
       <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
-        <p>• <strong>No Campus (12/12):</strong> Até 8 convidados por formando. <span style="color:var(--accent-rose); font-weight:700;">Animais são PROIBIDOS no campus.</span></p>
+        <p>• <strong>No Campus (12/12):</strong> A partir das 09h00. Até 8 convidados por formando (crianças até 3 anos não contam). <span style="color:var(--accent-rose); font-weight:700;">Animais são PROIBIDOS no campus.</span></p>
         <p>• <strong>Family Day (Estúdio SP):</strong> Duração de 1 hora, permite até 10 familiares + 01 pet (incluso 5 fotos digitais tratadas).</p>
         <p>• <strong>Local Estúdio:</strong> Rua Silva Jardim, 151 - Bairro Bela Vista (Porto Alegre).</p>
         <p>• <strong>Agendamento:</strong> WhatsApp (51) 98210-0021.</p>
@@ -547,6 +547,38 @@ function renderMediaGuide() {
           <li>Não pode atrasar o cronograma da foto oficial da turma.</li>
           <li>Canudo/chapéu oficial é exclusivo da SP; fotógrafo particular deve levar o dele.</li>
         </ul>
+      </div>
+    </div>
+
+    <!-- Guia de Vestimenta Oficial dos Formandos e Familiares (12/12) -->
+    <div class="glass-panel guide-card" style="border-color: rgba(245, 158, 11, 0.4); background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, rgba(15,23,42,0.95) 100%);">
+      <div class="guide-icon" style="background: rgba(245, 158, 11, 0.2); color: var(--accent-amber);">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path></svg>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem;">
+        <h4 class="guide-title" style="color: var(--accent-amber); margin-bottom:0;">Vestimenta na Prova de Togas (12/12)</h4>
+        <span style="background:rgba(245,158,11,0.2); color:var(--accent-amber); font-size:0.75rem; padding:0.15rem 0.5rem; border-radius:var(--radius-sm); font-weight:700;">OFICIAL SP</span>
+      </div>
+      <p class="guide-desc">Orientações de roupas para as fotos individuais, coletivas e com familiares.</p>
+
+      <div style="margin-top:0.75rem; font-size:0.85rem; line-height:1.6; color:var(--text-secondary);">
+        <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-cyan); margin-bottom:0.65rem;">
+          <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
+            🎓 Como os Formandos de ADS devem se vestir:
+          </strong>
+          <p style="margin-bottom:0.25rem;">• <strong>Calça e Calçados:</strong> Preferencialmente <strong>calça e calçados pretos fechados</strong> (para não destoar por baixo da toga nas fotos oficiais de beca).</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Sob a Toga (Calor):</strong> Quem <em>não</em> for tirar foto de camiseta pós-toga pode ir com uma roupa bem leve e fresca por baixo da toga devido ao calor de dezembro.</p>
+          <p style="margin:0;">• <strong>Foto de Camiseta da Turma:</strong> Quem for participar da foto de turma sem toga deve levar a camiseta oficial do curso (ou camiseta de cor lisa combinada com a turma).</p>
+        </div>
+
+        <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-emerald);">
+          <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
+            👨‍👩‍👧‍👦 Como os Familiares e Convidados devem se vestir:
+          </strong>
+          <p style="margin-bottom:0.25rem;">• <strong>Estilo Livre:</strong> A família pode ir com traje que combine com o estilo próprio (sem exigência rígida: esporte fino, casual elegante, tons neutros, preto/branco ou pilchado tradicional).</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Convidados no Campus:</strong> Até 8 convidados por formando.</p>
+          <p style="margin:0;">• <strong>Crianças:</strong> Crianças de até 3 anos <strong>NÃO contam</strong> no limite de 8 convidados!</p>
+        </div>
       </div>
     </div>
   `;
