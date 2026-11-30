@@ -321,7 +321,7 @@ function renderApitaco() {
 }
 
 /* ==========================================================================
-   8. VOTAÇÃO DO VÍDEO DOS FAMILIARES
+   8. VOTAÇÃO DO VÍDEO DOS FAMILIARES (RESULTADO OFICIAL HOMOLOGADO)
    ========================================================================== */
 function renderVoting() {
   const container = document.getElementById("voting-container");
@@ -329,73 +329,89 @@ function renderVoting() {
   if (!container || !dados) return;
 
   const sol = dados.placarGeralSolenidade;
+  const arvoreCursos = sol?.detalheCursos?.arvore || sol?.arvore || [];
+  const cartazCursos = sol?.detalheCursos?.cartaz || sol?.cartaz || [];
+  const totalArvore = sol?.placarVotos?.arvoreTotal ?? 21;
+  const totalCartaz = sol?.placarVotos?.cartazTotal ?? 12;
+
   const solHtml = sol ? `
-    <div class="glass-panel" style="grid-column: 1 / -1; padding: 1.25rem 1.5rem; border-color: rgba(6,182,212,0.3); background: linear-gradient(135deg, rgba(6,182,212,0.06) 0%, rgba(15,23,42,0.85) 100%); margin-bottom: 0.5rem; border-radius: var(--radius-lg);">
+    <div class="glass-panel" style="grid-column: 1 / -1; padding: 1.25rem 1.5rem; border: 1.5px solid var(--accent-emerald); background: linear-gradient(135deg, rgba(16,185,129,0.08) 0%, rgba(15,23,42,0.92) 100%); margin-bottom: 0.75rem; border-radius: var(--radius-lg); box-shadow: 0 0 20px rgba(16,185,129,0.12);">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
         <div style="display:flex; align-items:center; gap:0.5rem;">
-          <span style="font-size:1.25rem;">🌐</span>
-          <h4 style="margin:0; font-size:1.02rem; font-weight:700; color:var(--accent-cyan);">Placar Geral da Solenidade (Outros Cursos de TI + Engenharias)</h4>
+          <span style="font-size:1.4rem;">🏆</span>
+          <h4 style="margin:0; font-size:1.05rem; font-weight:800; color:var(--accent-emerald);">Resultado Oficial Homologado: Modelo Árvore (100% Digital)</h4>
         </div>
-        <span style="font-size:0.75rem; color:var(--text-muted); background:rgba(255,255,255,0.05); padding:0.2rem 0.55rem; border-radius:var(--radius-sm);">
-          Atualizado via WhatsApp: ${sol.atualizadoEm}
+        <span style="font-size:0.75rem; color:var(--accent-emerald); background:rgba(16,185,129,0.18); border:1px solid var(--accent-emerald); padding:0.25rem 0.65rem; border-radius:var(--radius-full); font-weight:700;">
+          ${dados.statusEncerramento || "ENCERRADA • VENCEDOR DEFINIDO"}
         </span>
       </div>
-      <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:1rem; line-height:1.5;">
-        ${sol.status}
+      <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:1rem; line-height:1.5;">
+        ${sol.status || "Votação encerrada entre todos os cursos da solenidade (TI + Engenharias). O Modelo Árvore venceu com 21 votos contra 12 do Modelo Cartaz."}
       </p>
-      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:1rem;">
-        <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.25); border-radius:var(--radius-md); padding:0.85rem;">
-          <div style="display:flex; justify-content:space-between; font-weight:700; font-size:0.85rem; color:var(--accent-emerald); margin-bottom:0.4rem;">
-            <span>🌳 Modelo Árvore (Digital)</span>
-            <span>${sol.arvore.length} cursos</span>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:1rem;">
+        <div style="background:rgba(16,185,129,0.12); border:1.5px solid var(--accent-emerald); border-radius:var(--radius-md); padding:0.95rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; font-weight:800; font-size:0.9rem; color:var(--accent-emerald); margin-bottom:0.5rem;">
+            <span>🌳 Modelo Árvore (VENCEDOR)</span>
+            <span style="background:var(--accent-emerald); color:#000; padding:0.15rem 0.55rem; border-radius:var(--radius-full); font-size:0.75rem; font-weight:800;">${totalArvore} votos (64%)</span>
           </div>
           <ul style="margin:0; padding-left:1.1rem; font-size:0.8rem; color:var(--text-secondary); line-height:1.6;">
-            ${sol.arvore.map(c => `<li>${c}</li>`).join("")}
+            ${arvoreCursos.map(c => `<li>${c}</li>`).join("")}
           </ul>
         </div>
-        <div style="background:rgba(245,158,11,0.08); border:1px solid rgba(245,158,11,0.25); border-radius:var(--radius-md); padding:0.85rem;">
-          <div style="display:flex; justify-content:space-between; font-weight:700; font-size:0.85rem; color:var(--accent-amber); margin-bottom:0.4rem;">
-            <span>📜 Modelo Cartaz (Presencial)</span>
-            <span>${sol.cartaz.length} cursos</span>
+        <div style="background:rgba(255,255,255,0.03); border:1px dashed rgba(255,255,255,0.2); border-radius:var(--radius-md); padding:0.95rem; opacity:0.85;">
+          <div style="display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:0.9rem; color:var(--text-muted); margin-bottom:0.5rem;">
+            <span>📜 Modelo Cartaz (Não Eleito)</span>
+            <span style="background:rgba(255,255,255,0.1); color:var(--text-secondary); padding:0.15rem 0.55rem; border-radius:var(--radius-full); font-size:0.75rem; font-weight:700;">${totalCartaz} votos (36%)</span>
           </div>
-          <ul style="margin:0; padding-left:1.1rem; font-size:0.8rem; color:var(--text-secondary); line-height:1.6;">
-            ${sol.cartaz.map(c => `<li>${c}</li>`).join("")}
-          </ul>
-        </div>
-        <div style="background:rgba(6,182,212,0.08); border:1px dashed rgba(6,182,212,0.35); border-radius:var(--radius-md); padding:0.85rem;">
-          <div style="display:flex; justify-content:space-between; font-weight:700; font-size:0.85rem; color:var(--accent-cyan); margin-bottom:0.4rem;">
-            <span>⚖️ Fiel da Balança</span>
-            <span>Votação em Aberto</span>
-          </div>
-          <ul style="margin:0; padding-left:1.1rem; font-size:0.8rem; color:var(--text-secondary); line-height:1.6;">
-            ${sol.pendente.map(c => `<li><strong>${c}</strong> (Definição até 20/11)</li>`).join("")}
+          <ul style="margin:0; padding-left:1.1rem; font-size:0.8rem; color:var(--text-muted); line-height:1.6;">
+            ${cartazCursos.map(c => `<li>${c}</li>`).join("")}
           </ul>
         </div>
       </div>
     </div>
   ` : "";
 
-  container.innerHTML = solHtml + dados.opcoes.map(opcao => `
-    <div class="glass-panel voting-card">
-      <div>
-        <span class="voting-tag">Opção em Votação</span>
-        <h4 class="voting-title">${opcao.nome}</h4>
-        <p class="voting-desc">${opcao.descricao}</p>
-        <div class="voting-vantagem">
-          💡 <strong>Destaque:</strong> ${opcao.vantagens}
+  container.innerHTML = solHtml + dados.opcoes.map(opcao => {
+    const isWinner = opcao.id === "arvore";
+    const tagHtml = isWinner
+      ? `<span class="voting-tag" style="background:rgba(16,185,129,0.2); color:var(--accent-emerald); border:1px solid var(--accent-emerald); padding:0.25rem 0.65rem; border-radius:var(--radius-full); font-weight:800; display:inline-flex; align-items:center; gap:0.35rem; font-size:0.75rem; letter-spacing:0.04em;">🏆 MODELO VENCEDOR (ESCOLHIDO)</span>`
+      : `<span class="voting-tag" style="background:rgba(239,68,68,0.12); color:#fca5a5; border:1px solid rgba(239,68,68,0.3); padding:0.25rem 0.65rem; border-radius:var(--radius-full); font-weight:700; display:inline-flex; align-items:center; gap:0.35rem; font-size:0.75rem; letter-spacing:0.04em;">❌ NÃO UTILIZADO • DESCARTADO</span>`;
+
+    const cardStyle = isWinner
+      ? `border:2px solid var(--accent-emerald); box-shadow: 0 0 25px rgba(16,185,129,0.18); background: linear-gradient(135deg, rgba(16,185,129,0.06) 0%, rgba(15,23,42,0.9) 100%);`
+      : `opacity:0.72; border:1px dashed rgba(255,255,255,0.2); filter: saturate(0.85); background: rgba(15,23,42,0.6);`;
+
+    const statusBanner = isWinner
+      ? `<div style="background:rgba(16,185,129,0.12); border-left:4px solid var(--accent-emerald); padding:0.85rem; border-radius:var(--radius-sm); margin:1rem 0; font-size:0.85rem; color:var(--text-primary); line-height:1.5;">
+          🎉 <strong>Vencedor por 21 x 12 votos!</strong> Todos os formandos devem seguir este modelo. Monte o mosaico com até 6 fotos e suba no portal da SP Produtora até <strong>24/01/2027</strong>. Você <strong>NÃO</strong> precisa levar nada no dia 12/12!
+        </div>`
+      : `<div style="background:rgba(239,68,68,0.08); border-left:4px solid #ef4444; padding:0.85rem; border-radius:var(--radius-sm); margin:1rem 0; font-size:0.85rem; color:var(--text-secondary); line-height:1.5;">
+          🚫 <strong>Opção Superada na Votação:</strong> Você <strong>NÃO</strong> precisa comprar cartolina nem imprimir folha A3 para a Prova de Togas.
+        </div>`;
+
+    return `
+      <div class="glass-panel voting-card" style="${cardStyle}">
+        <div>
+          <div style="margin-bottom:0.75rem;">${tagHtml}</div>
+          <h4 class="voting-title" style="${isWinner ? 'color:var(--accent-emerald);' : 'color:var(--text-secondary);'}">${opcao.nome}</h4>
+          <p class="voting-desc">${opcao.descricao}</p>
+          ${statusBanner}
+          <div class="voting-vantagem" style="${isWinner ? '' : 'border-left-color:var(--text-muted); color:var(--text-secondary); background:rgba(255,255,255,0.04);'}">
+            💡 <strong>Destaque:</strong> ${opcao.vantagens}
+          </div>
+        </div>
+        <div class="voting-actions">
+          <button class="btn-primary" onclick="openVideoModal('${opcao.embedId}', '${opcao.nome}')" style="${isWinner ? '' : 'background:rgba(255,255,255,0.1); color:var(--text-secondary);'}">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            Assistir Exemplo no Vimeo
+          </button>
+          <a href="${opcao.videoUrl}" target="_blank" rel="noopener" class="btn-secondary">
+            Abrir Link Externo ↗
+          </a>
         </div>
       </div>
-      <div class="voting-actions">
-        <button class="btn-primary" onclick="openVideoModal('${opcao.embedId}', '${opcao.nome}')">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-          Assistir Exemplo no Vimeo
-        </button>
-        <a href="${opcao.videoUrl}" target="_blank" rel="noopener" class="btn-secondary">
-          Abrir Link Externo ↗
-        </a>
-      </div>
-    </div>
-  `).join("");
+    `;
+  }).join("");
 }
 
 /* ==========================================================================
@@ -981,7 +997,7 @@ function updateChecklistProgress() {
 /* ==========================================================================
    18. SIMULADOR DE ORÇAMENTO DA FORMATURA
    ========================================================================== */
-window.calculateGraduationBudget = function() {
+function calculateGraduationBudget() {
   const basePackage = 1200; // Standard com quadro
   const extrasEl = document.getElementById("calc-extras");
   const installmentsEl = document.getElementById("calc-installments");
@@ -1001,17 +1017,20 @@ window.calculateGraduationBudget = function() {
       ? "Valor integral à vista" 
       : `ou ${installments}x de R$ ${perInstallment}`;
   }
-};
+}
+window.calculateGraduationBudget = calculateGraduationBudget;
 
 /* ==========================================================================
    19. GERADOR DE BADGE DO FORMANDO ADS
    ========================================================================== */
-window.updateBadgePreview = function() {
+function updateBadgePreview() {
   const input = document.getElementById("badge-name-input");
   const displayName = document.getElementById("badge-display-name");
-  if (!input || !displayName) return;
-  displayName.textContent = input.value.trim().toUpperCase() || "FORMANDO ADS";
-};
+  if (!displayName) return;
+  const val = (input && typeof input.value === "string") ? input.value.trim().toUpperCase() : "";
+  displayName.textContent = val || "FORMANDO ADS";
+}
+window.updateBadgePreview = updateBadgePreview;
 
 window.copyBadgeShareText = function() {
   const input = document.getElementById("badge-name-input");
@@ -1069,12 +1088,13 @@ function loadStoredPlacar() {
     } catch(e) {}
   }
 
+  // Placar oficial apurado e homologado pela SP Produtora (25/11)
   return {
-    total: 0,
-    arvore: 0,
-    cartaz: 0,
-    pctArvore: 0,
-    pctCartaz: 0
+    total: 33,
+    arvore: 21,
+    cartaz: 12,
+    pctArvore: 64,
+    pctCartaz: 36
   };
 }
 
