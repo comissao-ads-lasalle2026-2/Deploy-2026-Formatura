@@ -1,6 +1,6 @@
 # 🚀 HANDOVER DO PROJETO: PORTAL FORMATURA ADS 2026/2 (UNILASALLE)
 > **Instruções para o Antigravity / Desenvolvedor ao abrir este projeto no Linux**  
-> *Data do Handover: 13 de Novembro de 2026*  
+> *Data do Handover: 30 de Novembro de 2026 (Pós-Sincronização WhatsApp 19/11 a 30/11)*  
 > *Branch Principal:* `main`  
 > *Repositório Oficial:* `https://github.com/comissao-ads-lasalle2026-2/Deploy-2026-Formatura.git`  
 > *Deploy em Produção (GitHub Pages):* [https://comissao-ads-lasalle2026-2.github.io/Deploy-2026-Formatura/](https://comissao-ads-lasalle2026-2.github.io/Deploy-2026-Formatura/)
@@ -39,9 +39,13 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 │   │   └── style.css           # Design System completo: Glassmorphism, temas, animações neon e responsividade mobile
 │   └── js/
 │       ├── data.js             # Base oficial estática curada (cronograma ADS, regras de togas, músicas, FAQ, paraninfos)
-│       ├── data.json           # Feed dinâmico de avisos extraídos do WhatsApp pelo script Python
+│       ├── data.json           # Feed dinâmico de avisos extraídos do WhatsApp pelo script Python (atualizado até 30/11)
 │       ├── app.js              # Lógica da aplicação (timer regressivo, filtros, checklist, simulador de orçamento, votação com voto único, hash SHA-256)
 │       └── arcade.js           # Easter Egg Retrô: Cyber Pinball 2026 e Bomber-ADS com física e Web Audio API
+├── docs/                       # Central de Documentos Oficiais da Formatura (PDFs para download direto)
+│   ├── Guia_Oficial_SP_Produtora_Acesso_FamilyDay.pdf
+│   ├── Orientacoes_Apitaco_ADS.pdf
+│   └── README.md
 ├── scripts/
 │   ├── atualizar_portal.py     # Script Python para parsing de exports do WhatsApp e atualização do data.json
 │   └── google_apps_script.js   # Script pronto para deploy no Google Apps Script (Web App) para votações em planilha
@@ -53,11 +57,37 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 
 ---
 
-## 📅 4. Calendário Oficial e Marcos Críticos da Formatura
+## 📅 4. Calendário Oficial e Status Atualizado (Hoje: 30/11/2026)
 
-1. **APITAÇO OFICIAL DE ADS (Urgente):**
-   - **Data:** Segunda-feira, **16/11/2026**.
-   - **Horário:** Chegar às **18h30** (início pontual às 19h00).
+1. **APITAÇO OFICIAL DE ADS:**
+   - **Status:** **REALIZADO COM SUCESSO EM 16/11/2026**.
+   - Homenageados: Prof. Mozart Lemos de Siqueira (Paraninfo) e Tutora Priscila Gonçalves (Homenageada).
+
+2. **ENQUETE: VÍDEO DE HOMENAGEM AOS FAMILIARES:**
+   - **Status:** **ENCERRADA EM 20/11/2026 (Confirmada em 25/11 pela SP Produtora)**.
+   - **Vencedor Oficial:** **Modelo Árvore Genealógica (100% Digital)** por **21 a 12 votos** na contagem individual da solenidade.
+   - **Efeito Prático:** Nenhum formando precisará confeccionar ou levar cartaz A3 no dia da Prova de Togas. Cada formando subirá suas fotos em JPG diretamente no portal da produtora até **24/01/2027**.
+
+3. **EXAME DO ENADE 2026:**
+   - **Status:** **REALIZADO EM 29/11/2026**.
+
+4. **PROVA DE TOGAS NO CAMPUS (PRÓXIMO MARCO IMEDIATO):**
+   - **Data:** Sábado, **12/12/2026** (período da manhã, a partir das 09h00).
+   - **Horário:** Todos devem se programar para chegar às **09h00**. A Unilasalle enviará a grade de minutos de cada turma na semana do evento.
+   - **Vestimenta dos Formandos (Orientações de 30/11):** Calça e calçados pretos fechados (para não destoar da toga). Camiseta do curso (ou lisa combinada) para quem for participar da foto de camiseta pós-toga. Quem não for participar pode ir com roupa leve por baixo da toga devido ao calor.
+   - **Vestimenta dos Familiares:** Roupa livre no contexto familiar (tons neutros, preto/branco ou social leve).
+   - **Convidados:** Até 8 pessoas no campus. **Crianças de até 3 anos NÃO contam no limite**.
+   - **Pets:** Expressamente **proibida a entrada de animais no campus**. Pets são permitidos exclusivamente no estúdio da produtora no Family Day.
+   - **Family Day no Estúdio:** 1 hora de ensaio, até 10 familiares e 1 pet. Agendamento pelo WhatsApp: `(51) 98210-0021`.
+
+5. **PRAZO FINAL DE MÍDIAS NO PORTAL DA SP PRODUTORA:**
+   - **Data Limite:** **24/01/2027**.
+   - **Música MP3:** Até 8MB, 160kbps+, marcando ponto de corte de 30s.
+   - **Foto Pessoal & Mosaico do Vídeo dos Pais:** Upload no portal do formando.
+   - **Aviso Importante:** Desconsiderar qualquer valor de R$ 0,01 exibido no auto-cadastro do portal da SP Produtora.
+
+6. **COLAÇÃO DE GRAU PRESENCIAL:**
+   - **Data:** **06/03/2027 às 15h00** (Ensaio geral: 03/03 às 19h00).
    - **Ponto de Encontro:** **Sala Google**.
    - **Paraninfo Escolhido:** Prof. Mozart Lemos de Siqueira (Prédio 15, Sala 801).
    - **Homenageada Escolhida:** Tutora Priscila Gonçalves (Prédio 1, 6º andar).
