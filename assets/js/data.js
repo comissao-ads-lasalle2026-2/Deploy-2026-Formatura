@@ -11,9 +11,9 @@ const GRADUATION_DATA = {
     semestre: "2026/2",
     grupoWhats: "TI + ENGENHARIAS 2026/2 - standart com quadro",
     pacoteEscolhido: "Standard com Quadro (R$ 1.200,00)",
-    ultimaAtualizacao: "30/11/2026 às 10:45",
-    contagemRegressivaAlvo: "2026-12-12T09:00:00-03:00", // Próximo evento crítico: Prova de Togas Oficial
-    contagemRegressivaTitulo: "Contagem Regressiva: Prova de Togas no Campus Unilasalle (12/12 às 09h)",
+    ultimaAtualizacao: "01/12/2026 às 17:40 (E-mail Oficial Unilasalle & SP Produtora)",
+    contagemRegressivaAlvo: "2026-12-12T09:00:00-03:00", // Próximo evento crítico: Prova de Togas Oficial (Turma ADS às 09h)
+    contagemRegressivaTitulo: "Contagem Regressiva: Prova de Togas ADS — Espaço Multicultural (12/12 às 09h)",
     
     // Conexão oficial com a Planilha de Votações no Google Drive (Google Apps Script)
     // Audita voto único por matrícula e consolida o placar em tempo real:
@@ -33,37 +33,37 @@ const GRADUATION_DATA = {
     {
       id: "urgente-togas",
       tipo: "warning", // danger, warning, info
-      badge: "PRÓXIMO MARCO • SÁBADO 12/12",
-      titulo: "Prova de Togas no Campus: Chegada às 09h, Calçados Pretos e Regras de Convidados",
-      descricao: "Programem-se para o primeiro horário (09h00). Os formandos devem trajar calça e calçado pretos (para não destoar da toga). Permitidos até 8 convidados (crianças até 3 anos NÃO contam). Proibida a entrada de animais no campus.",
+      badge: "GRADE OFICIAL DIVULGADA • 12/12",
+      titulo: "ADS Abre a Prova de Togas às 09h00 no Espaço Multicultural (Chegar 08h45)",
+      descricao: "Confirmado no e-mail oficial de 01/12! ADS (10 formandos) inicia às 09h00 (chegar 15 min antes), com professores chegando às 10h00 e previsão de término às 13h00. Local: Espaço Multicultural (ao lado da Biblioteca). Leve água/lanches (não haverá venda no campus) e atenção: não há isenção de estacionamento.",
       linkAcao: "#midia",
-      textoAcao: "Ver Regras da Toga"
+      textoAcao: "Ver Cronograma & Regras"
     },
     {
       id: "vitoria-arvore",
       tipo: "info",
-      badge: "RESULTADO OFICIAL • 21 x 12",
-      titulo: "Vídeo de Homenagem: Modelo Árvore (Digital) Venceu na Solenidade!",
-      descricao: "Confirmado pela SP Produtora: o Modelo Árvore venceu na contagem individual. NENHUM formando precisará confeccionar ou levar cartaz A3 no dia 12/12. O envio das fotos em JPG será feito pelo portal até 24/01/2027.",
+      badge: "ESCLARECIMENTO • CARTAZ A3 vs ÁRVORE",
+      titulo: "Atenção ao E-mail Padrão da Unilasalle: Nossa Turma Usa Modelo Árvore (Digital)!",
+      descricao: "O texto padrão da Unilasalle menciona cartaz A3, mas o Cronograma Oficial da SP Produtora para TI + Engenharias (anexo ao mesmo e-mail) já NÃO prevê gravação com cartaz, confirmando a vitória do Modelo Árvore (21 x 12). Fotos digitais são enviadas no portal até 24/01/2027.",
       linkAcao: "#votacao",
-      textoAcao: "Ver Resultado Oficial"
+      textoAcao: "Entender a Decisão"
     },
     {
       id: "aviso-sistema-sp",
       tipo: "info",
-      badge: "AVISO IMPORTANTE • PORTAL SP",
-      titulo: "Desconsiderar Cobrança de R$ 0,01 no Portal da SP Produtora",
-      descricao: "A produtora esclareceu que qualquer valor de R$ 0,01 exibido no auto-cadastro deve ser ignorado. O pacote já foi pago diretamente com a Unilasalle via CASA. O portal serve apenas para upload de fotos e músicas.",
-      linkAcao: "#faq",
-      textoAcao: "Ver Orientações"
+      badge: "PRAZO & CONTRATO • PROVA DE TOGA",
+      titulo: "Contrato Quitado Obrigatório + Fotos Entregues em Até 20 Dias Corridos",
+      descricao: "Somente formandos com contrato da Colação Presencial assinado e pago podem participar no dia 12/12. Desconsidere cobranças de R$ 0,01 no portal SP. As fotos oficiais da Prova de Toga serão liberadas em até 20 dias corridos após o evento.",
+      linkAcao: "#documentos",
+      textoAcao: "Baixar Comunicado PDF"
     }
   ],
 
   // Destaques e estatísticas rápidas
   estatisticas: [
-    { label: "Pacote ADS Fechado", valor: "Standard c/ Quadro", detalhe: "R$ 1.200,00" },
-    { label: "Próximo Marco", valor: "Prova de Togas", detalhe: "12/12 a partir das 09h" },
-    { label: "Vídeo Homenagem", valor: "Árvore Digital", detalhe: "Venceu por 21 a 12" },
+    { label: "Horário ADS (12/12)", valor: "09h00 (Chegar 08h45)", detalhe: "Profs ADS: 10h • Fim: ~13h" },
+    { label: "Local de Encontro", valor: "Espaço Multicultural", detalhe: "Ao lado da Biblioteca" },
+    { label: "Vídeo Homenagem", valor: "Árvore Digital", detalhe: "Sem cartaz A3 no dia 12/12" },
     { label: "Colação de Grau", valor: "06/03 às 15h", detalhe: "Ensaio: 03/03 às 19h" }
   ],
 
@@ -89,11 +89,11 @@ const GRADUATION_DATA = {
     },
     {
       id: "prova-togas",
-      titulo: "Contagem Regressiva: Prova de Togas no Campus Unilasalle (12/12 às 09h)",
+      titulo: "Contagem Regressiva: Prova de Togas ADS — Espaço Multicultural (12/12 às 09h)",
       dataAlvo: "2026-12-12T09:00:00-03:00",
-      descricao: "Sessão oficial com a SP Produtora no campus. Fotos individuais, com a turma e familiares (até 8 convidados). Chegue com 30min de antecedência!",
-      estatisticaValor: "Prova de Togas",
-      estatisticaDetalhe: "12/12 a partir das 09h",
+      descricao: "Turma ADS (10 formandos) abre às 09h00 (chegar 08h45) no Espaço Multicultural (ao lado da Biblioteca). Professores de ADS às 10h00. Até 8 familiares (crianças até 5 anos não contam). Previsão de término: 13h00.",
+      estatisticaValor: "Prova de Togas ADS",
+      estatisticaDetalhe: "12/12 às 09h (Chegar 08h45)",
       linkAcao: "#midia"
     },
     {
@@ -179,12 +179,22 @@ const GRADUATION_DATA = {
     },
     {
       id: 6,
-      titulo: "Prova de Togas Oficial",
+      titulo: "Prova de Togas Oficial (Turma ADS abre às 09h00)",
       data: "12/12/2026",
-      hora: "A partir das 09:00 (Manhã)",
+      hora: "09:00 às 13:00 (Chegar às 08:45)",
       status: "atual",
       badge: "PRÓXIMO MARCO • 12/12",
-      resumo: "Sessão oficial com a SP Produtora no campus. Chegar às 09h00 com calça e calçado pretos. Até 8 convidados (crianças até 3 anos não contam). Proibida a entrada de pets no campus.",
+      resumo: "Local: Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288). ADS (10 formandos) entra às 09h00; Professores ADS às 10h00. Inclui fotos individuais, com até 8 familiares (4 poses; crianças até 5 anos não contam), teaser, save the date, foto de turma e sorteio do orador! Levar água/lanche; não há isenção de estacionamento.",
+      focoAds: true
+    },
+    {
+      id: 6.5,
+      titulo: "Disponibilização das Fotos da Prova de Togas",
+      data: "Até 01/01/2027",
+      hora: "Até 20 dias corridos após 12/12",
+      status: "futuro",
+      badge: "Prazo Oficial SP",
+      resumo: "Conforme comunicado oficial da Unilasalle (01/12), as fotos da Prova de Toga serão disponibilizadas em até 20 dias corridos após a realização do evento.",
       focoAds: true
     },
     {
@@ -340,23 +350,46 @@ const GRADUATION_DATA = {
     }
   },
 
-  // Prova de Togas e Regras de Fotógrafo Particular
+  // Prova de Togas e Regras de Fotógrafo Particular (Atualizado com E-mail Oficial de 01/12/2026)
   provaToga: {
-    data: "12 de Dezembro de 2026 (Sábado de Manhã)",
-    horario: "A partir das 09h00 (Programar-se obrigatoriamente para as 09h00)",
-    orientacaoHorario: "A SP Produtora (Paola Vieira) confirmou em 30/11 que a grade com a divisão de minutos exatos de cada turma só será divulgada na semana do evento. Todos os formandos e familiares devem se programar para chegar impreterivelmente às 09h00. Qualquer horário posterior servirá apenas como margem de folga.",
-    convidadosCampus: "Até 8 pessoas permitidas no campus (Crianças de até 3 anos NÃO contam)",
-    localCampus: "Campus Unilasalle - Canoas/RS (PROIBIDA a entrada de animais/pets no campus)",
+    data: "12 de Dezembro de 2026 (Sábado)",
+    horario: "Turma ADS: 09h00 (Chegar com 15 min de antecedência — 08h45) | Término previsto: 13h00",
+    localEncontro: "Espaço Multicultural (ao lado da Biblioteca da Universidade La Salle)",
+    enderecoCampus: "Avenida Victor Barreto, 2288, Centro, Canoas/RS",
+    estacionamento: "NÃO haverá isenção da tarifa de estacionamento no dia do evento.",
+    acessibilidade: "Caso algum familiar necessite de cadeira de rodas, solicitar previamente via eventos@unilasalle.edu.br.",
+    chuva: "Em caso de chuva, o Setor de Eventos entrará em contato para confirmar a realização na data prevista.",
+    prazoFotos: "Até 20 dias corridos após a realização do evento (previsão: até 01/01/2027).",
+    orientacaoHorario: "GRADE OFICIAL DIVULGADA (01/12): ADS é a primeira turma do dia! Os 10 formandos de ADS iniciam às 09h00 (chegar 15 min antes, às 08h45). Professores de ADS (Paraninfo e Homenageada) chegam às 10h00. O escalonamento entre turmas serve para que cada grupo conclua a colocação da toga e siga para o circuito simultâneo.",
+    gradeHorariosCursos: [
+      { horario: "09h00 (Chegar 08h45)", cursos: "Análise e Desenvolvimento de Sistemas — ADS (10 formandos)", profs: "10h00", destaqueAds: true },
+      { horario: "09h30", cursos: "Ciência da Computação (6), Gestão da TI (1), Ciência de Dados (2), Eng. Civil (3), Eng. Elétrica (1), Eng. Mecânica (2)", profs: "10h30", destaqueAds: false },
+      { horario: "10h00", cursos: "Engenharia de Produção (16 formandos) + 1 formanda de Administração", profs: "11h30", destaqueAds: false }
+    ],
+    roteiroOficial: [
+      "1. Colocação da toga (sala de togas restrita a formandos, paraninfo, homenageados e produtora)",
+      "2. Fotos externas com familiares — até 8 acompanhantes (4 poses/combinações); após suas fotos, familiares devem deixar o local",
+      "3. Fotos individuais com toga (na poltrona/estúdio oficial e fotos externas descontraídas/oficiais)",
+      "4. Gravação do vídeo Teaser da Prova de Togas (área externa, durante o circuito)",
+      "5. Fotos e vídeo da Turma de Toga (por curso) + Fotos com Paraninfo e Homenageados (Profs ADS às 10h00)",
+      "6. Gravação do vídeo Save the Date por turma",
+      "7. Foto da turma de camiseta (opcional, exclusivamente nos espaços externos; sem camiseta personalizada, usar camiseta preta lisa)",
+      "8. Escolha, por sorteio, do orador que fará a leitura do discurso na Colação de Grau"
+    ],
+    notaCartazVsArvore: "O e-mail padrão da Unilasalle menciona gravação de cartaz A3, porém o Cronograma Oficial específico da SP Produtora para TI + Engenharias (anexo ao mesmo e-mail) já NÃO inclui gravação com cartaz, confirmando a vitória homologada do Modelo Árvore (100% Digital, 21 x 12 votos), cujas fotos são enviadas no portal até 24/01/2027.",
+    convidadosCampus: "Até 8 acompanhantes por formando (4 poses/combinações nas fotos). Crianças de até 5 anos NÃO contam no limite (regra oficial do comunicado Unilasalle). Após concluírem suas fotos, familiares devem deixar o local.",
+    localCampus: "Espaço Multicultural — Av. Victor Barreto, 2288, Canoas/RS (PROIBIDA a entrada de animais e consumo de bebidas alcoólicas)",
     organizacaoSabado: {
-      chegadaCampus: "09h00 (Horário base oficial para todos os formandos e familiares)",
-      avisoGrade: "Grade exata por turma sai somente na semana do evento (semana de 07/12 a 12/12).",
-      salaoBarbearia: "Como o evento é sábado pela manhã, agende serviços de salão de beleza, penteado, maquiagem e barbearia para as primeiras horas do dia (ou corte de cabelo/barba na sexta-feira, véspera) para estar no campus pontualmente antes das 09h00.",
-      deslocamentoMetropolitano: "Formandos e familiares de Porto Alegre e demais municípios da Região Metropolitana devem antecipar a saída para absorver trânsito na BR-116 e tempo de estacionamento no campus.",
-      avisoCamisetas: "A SP Produtora alertou que quem comprar camisetas agora pelo portal dificilmente terá o item pronto a tempo para o dia 12/12 devido ao prazo de confecção. Quem não tiver camiseta oficial pode ir com roupa neutra sob a toga ou roupa fresca para o calor de dezembro."
+      chegadaCampus: "08h45 no Espaço Multicultural (Turma ADS inicia pontualmente às 09h00; previsão de término às 13h00)",
+      avisoGrade: "Grade oficial confirmada em 01/12: ADS às 09h00, demais TI/Engenharias às 09h30 e Eng. Produção às 10h00. Professores de ADS chegam às 10h00 (reforçar convite ao Paraninfo e Homenageada!).",
+      salaoBarbearia: "Maquiagem e cabelo são de responsabilidade de cada formando (chegar pronto!). Para maquiagem diurna, usar acabamento mais fosco e NÃO exagerar no 'iluminador'; olhos podem ser marcados evitando tons muito coloridos (levar itens para retoque). Penteados devem ser feitos da altura das orelhas para baixo, evitando grampos, piercings e acessórios pontiagudos que incomodem com o barrete.",
+      deslocamentoMetropolitano: "Antecipe a saída para chegar às 08h45 no Espaço Multicultural (Av. Victor Barreto, 2288). Atenção: NÃO haverá isenção da tarifa de estacionamento no dia do evento.",
+      alimentacaoSeguranca: "Leve água e lanches leves — NÃO haverá comercialização de alimentos e bebidas no campus! A produtora não se responsabiliza por bens pessoais. Proibido bebidas alcoólicas e pets. Somente formandos com contrato assinado e pagamento realizado da Colação Presencial podem participar.",
+      avisoCamisetas: "Caso a turma não tenha confeccionado camiseta personalizada, a Unilasalle recomenda o uso de camiseta preta lisa para facilitar a foto sem toga. Proibido utilizar apenas roupas íntimas sob a toga."
     },
     vestimentaRecomendada: {
-      formando: "Calça e calçado pretos fechados (para harmonia visual com a toga). Quem for participar da foto de camiseta pós-toga deve levar a camiseta da turma (ou cor lisa combinada). Quem não for participar pode usar roupa leve por baixo da toga devido ao calor.",
-      familiares: "Traje livre dentro do estilo da família (tons neutros, preto/branco ou esporte fino leve)."
+      formando: "Roupas leves, preferencialmente calça preta, sapatos pretos e meias pretas (proibido usar apenas roupas íntimas sob a toga). Para deslocamentos no circuito, usar calçado confortável/rasteirinha — quem for usar salto alto nas fotos deve levá-lo separado e colocar apenas na hora dos cliques. Para foto sem toga, usar camiseta da turma ou camiseta preta lisa.",
+      familiares: "Traje livre dentro do estilo da família (tons neutros, preto/branco, casual elegante ou pilchado tradicional). Até 8 acompanhantes (4 poses/combinações; crianças até 5 anos não contam). Familiares aguardam na área externa e deixam o local após concluírem suas fotos."
     },
     familyDayEstudio: {
       duracao: "1 hora de ensaio",
@@ -368,16 +401,29 @@ const GRADUATION_DATA = {
       regrasPet: "O pet é permitido e muito bem-vindo EXCLUSIVAMENTE na sessão de estúdio da SP Produtora. No dia da Prova de Togas no Campus Unilasalle, animais são proibidos pelo regulamento institucional."
     },
     regrasFotografoParticular: [
-      "Prioridade Absoluta: o cronograma oficial da produtora vem primeiro. O formando NÃO pode se afastar com seu fotógrafo a ponto de perder as fotos coletivas de turma.",
-      "Acesso Exclusivo: aos estúdios oficiais montados no local, somente entram os formandos, equipe da produtora e professores.",
-      "Uso de Chapéu/Canudo da Produtora: é exclusivo da SP Produtora. Fotógrafo particular DEVE levar seu próprio chapéu/canudo se quiser fotos extras.",
-      "Troca de Roupa: após a foto oficial de toga, quem for participar da foto de camiseta de turma deve trocar de roupa imediatamente sem reter a toga.",
-      "Locais Autorizados: consultar as áreas livres do campus permitidas para fotógrafos externos."
+      "Prioridade Absoluta: o cronograma oficial da produtora vem primeiro; fotógrafos particulares não podem interferir ou prejudicar o andamento.",
+      "Chamada das Fotos Coletivas: permaneça próximo à turma! Caso algum formando não esteja presente na chamada, os registros coletivos serão feitos mesmo com sua ausência.",
+      "Intervalos Apenas: fotos particulares só podem ser feitas nos intervalos das atividades, após concluir a etapa com a produtora oficial.",
+      "Acesso & Cenários Restritos: sala de togas, estúdios e cenários oficiais são restritos aos formandos, paraninfo, homenageados e produtora. Familiares e fotógrafos particulares aguardam na área externa.",
+      "Uso de Barrete/Canudo: exclusivos da SP Produtora. Fotógrafos particulares DEVEM levar seus próprios materiais.",
+      "Lugares Públicos: por ocorrer em espaços abertos/públicos do campus, podem aparecer outras pessoas ao fundo das fotos."
     ]
   },
 
   // Central de Documentos Oficiais da Formatura (Arquivos para consulta e download na pasta docs/)
   documentosOficiais: [
+    {
+      id: "comunicado-prova-toga-1212",
+      titulo: "Comunicado Oficial: Prova de Toga (12/12 às 09h) — Unilasalle",
+      nomeArquivo: "Comunicado_Prova_de_Toga_12_12_Unilasalle.pdf",
+      caminho: "docs/Comunicado_Prova_de_Toga_12_12_Unilasalle.pdf",
+      formato: "PDF",
+      tamanho: "174 KB",
+      data: "01/12/2026",
+      emissor: "Setor de Eventos Unilasalle",
+      descricao: "Comunicado enviado por e-mail em 01/12/2026 com a grade oficial de horários por curso (ADS abre às 09h), local de encontro (Espaço Multicultural), cronograma, sorteio do orador, orientações de maquiagem/penteado, estacionamento, alimentação, acessibilidade e regras de fotógrafos particulares.",
+      destaque: true
+    },
     {
       id: "guia-sp-produtora",
       titulo: "Passo a Passo Oficial SP Produtora (Auto-Cadastro & Family Day)",
@@ -388,7 +434,7 @@ const GRADUATION_DATA = {
       data: "17/11/2026",
       emissor: "SP Produtora de Formaturas",
       descricao: "Guia completo distribuído via e-mail aos formandos. Contém o link oficial de auto-cadastro da nossa turma, criação de usuário no sistema, regras do ensaio Family Day com familiares e pet, e telefones diretos do suporte.",
-      destaque: true
+      destaque: false
     },
     {
       id: "orientacoes-apitaco",
@@ -404,8 +450,30 @@ const GRADUATION_DATA = {
     }
   ],
 
-  // Feed de Atualizações (extraído do chat do WhatsApp com contexto e data)
+  // Feed de Atualizações (extraído do chat do WhatsApp e e-mails oficiais com contexto e data)
   atualizacoesMural: [
+    {
+      id: "att-0112-email-oficial-pt",
+      data: "01/12/2026",
+      hora: "17:32",
+      autor: "Setor de Eventos Unilasalle & SP Produtora",
+      tag: "ADS Exclusivo",
+      titulo: "E-mail Oficial: Grade da Prova de Togas (ADS abre às 09h00 no Espaço Multicultural!)",
+      conteudo: "Divulgados os PDFs oficiais da Prova de Togas (12/12)! ADS (10 formandos) é a primeira turma: início às 09h00 (chegar às 08h45) no Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288), com professores chegando às 10h00 e término previsto às 13h00. Haverá sorteio do orador da Colação! Atenção: levar água/lanche (não haverá venda no campus), não há isenção de estacionamento, evitar iluminador em excesso na maquiagem, fazer penteado abaixo das orelhas (por causa do barrete) e levar calçado confortável se for usar salto. Fotos liberadas em até 20 dias corridos.",
+      linkWhats: "#midia",
+      relevanteAds: true
+    },
+    {
+      id: "att-0112-nota-cartaz",
+      data: "01/12/2026",
+      hora: "17:35",
+      autor: "Comissão ADS",
+      tag: "Votação",
+      titulo: "Nota de Esclarecimento: E-mail Padrão da Unilasalle vs Cronograma SP Produtora (Sem Cartaz A3)",
+      conteudo: "Quem ler o Comunicado PDF da Unilasalle notará uma menção padrão ao cartaz A3. Porém, o Cronograma Oficial específico da SP Produtora para TI + Engenharias (anexo ao mesmo e-mail) já NÃO inclui gravação com cartaz no roteiro de 7 etapas — confirmando que vale a decisão homologada do Modelo Árvore (100% Digital, 21 x 12 votos), com envio das fotos pelo portal até 24/01/2027.",
+      linkWhats: "#votacao",
+      relevanteAds: true
+    },
     {
       id: "att-3011-horarios-salao",
       data: "30/11/2026",
@@ -576,16 +644,28 @@ const GRADUATION_DATA = {
   // Perguntas Frequentes (FAQ)
   faq: [
     {
+      pergunta: "Qual o horário exato de ADS e o local de encontro na Prova de Togas (12/12)?",
+      resposta: "ADS é a primeira turma do dia! Os 10 formandos de ADS iniciam pontualmente às 09h00 (chegar com 15 min de antecedência, às 08h45) no Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288, Centro, Canoas/RS). Os professores de ADS (Paraninfo e Homenageada) chegam às 10h00. Previsão de término geral: 13h00. Atenção: NÃO haverá isenção de tarifa de estacionamento."
+    },
+    {
+      pergunta: "O e-mail da Unilasalle falou de cartaz A3 — preciso levar cartaz no dia 12/12?",
+      resposta: "NÃO! O e-mail da Unilasalle usa um texto institucional padrão para todas as formaturas. Porém, no Cronograma Oficial da SP Produtora específico da nossa solenidade (TI + Engenharias, anexo ao mesmo e-mail de 01/12), NÃO existe etapa de gravação com cartaz, confirmando a vitória homologada do Modelo Árvore (100% Digital, 21 x 12 votos), cujas fotos são enviadas pelo portal até 24/01/2027."
+    },
+    {
+      pergunta: "Quais as orientações oficiais de vestimenta, maquiagem, penteado e calçados para 12/12?",
+      resposta: "Formandos: roupas leves, preferencialmente calça preta, sapatos e meias pretas (PROIBIDO usar apenas roupas íntimas sob a toga). Para foto de turma sem toga sem camiseta personalizada, usar camiseta preta lisa. Levar calçado confortável/rasteirinha para deslocamento (quem quiser salto alto nas fotos deve trocá-lo só na hora dos cliques). Maquiagem diurna com acabamento mais fosco, SEM iluminador em excesso e evitar tons muito coloridos (levar itens para retoque). Penteados feitos da altura das orelhas para baixo, evitando grampos, piercings e acessórios pontiagudos por causa do barrete. Familiares: traje livre no estilo da família."
+    },
+    {
+      pergunta: "Crianças contam no limite de convidados? Os familiares ficam até as 13h?",
+      resposta: "São permitidos até 8 acompanhantes por formando (com 4 poses/combinações nas fotos). Conforme comunicado oficial da Unilasalle (01/12), crianças de até 5 anos NÃO contam no limite. Após realizarem suas fotos externas, os familiares devem ir embora / deixar o local, enquanto os formandos permanecem até o final do roteiro (~13h). Caso algum familiar precise de cadeira de rodas, solicitar previamente em eventos@unilasalle.edu.br."
+    },
+    {
+      pergunta: "Vai ter comida/bebida à venda no campus? Quando saem as fotos da Prova de Togas?",
+      resposta: "NÃO haverá comercialização de alimentos e bebidas no campus — leve água e lanches leves! Também é proibido o consumo de bebidas alcoólicas e a entrada de animais de estimação. A produtora não se responsabiliza por bens pessoais. As fotos da Prova de Toga serão disponibilizadas em até 20 dias corridos após o evento (previsão: até 01/01/2027). No mesmo dia 12/12 também será feito o sorteio do orador da Colação de Grau!"
+    },
+    {
       pergunta: "Preciso pagar o valor de R$ 0,01 que aparece no portal da SP Produtora?",
-      resposta: "NÃO! A representante oficial da SP Produtora (Paola) esclareceu expressamente no WhatsApp: desconsidere qualquer cobrança de R$ 0,01 no sistema. O valor da formatura é quitado diretamente com a Unilasalle via CASA. O portal da SP serve unicamente para upload das mídias (músicas/fotos) e consulta do material posteriormente."
-    },
-    {
-      pergunta: "Qual a vestimenta recomendada para os formandos e familiares na Prova de Togas (12/12)?",
-      resposta: "Para os formandos: calça e calçado pretos fechados (para manter a harmonia visual por baixo da toga). Caso a turma vá fazer fotos de camiseta pós-toga, ir com a camiseta do curso (ou camiseta lisa de mesma cor). Quem não for fazer foto de camiseta pode usar roupa leve por baixo da toga devido ao calor. Para os familiares: traje livre dentro do estilo da família (tons neutros, preto/branco ou esporte fino leve)."
-    },
-    {
-      pergunta: "Crianças contam no limite de convidados da Prova de Togas no Campus?",
-      resposta: "Não! Crianças de até 3 anos NÃO contam no limite de até 8 convidados por formando no campus Unilasalle."
+      resposta: "NÃO! A representante oficial da SP Produtora (Paola) esclareceu expressamente no WhatsApp: desconsidere qualquer cobrança de R$ 0,01 no sistema. O valor da formatura é quitado diretamente com a Unilasalle via CASA (e lembre-se: somente quem concluiu a assinatura do contrato e pagamento da Colação Presencial pode participar da Prova de Toga). O portal da SP serve unicamente para upload das mídias (músicas/fotos) e consulta do material posteriormente."
     },
     {
       pergunta: "Qual modelo de vídeo de homenagem aos pais venceu na solenidade?",
@@ -629,9 +709,9 @@ const GRADUATION_DATA = {
   contatos: [
     {
       nome: "Setor de Eventos Unilasalle",
-      papel: "Organização institucional, protocolo e salas",
+      papel: "Organização institucional, protocolo, salas e pedido prévio de cadeira de rodas (eventos@unilasalle.edu.br)",
       whatsapp: "+555195719015",
-      whatsappFormatado: "(51) 9571-9015",
+      whatsappFormatado: "(51) 9571-9015 • eventos@unilasalle.edu.br",
       horario: "Segunda a Sexta, das 9h às 18h",
       link: "https://wa.me/555195719015",
       tag: "Unilasalle"

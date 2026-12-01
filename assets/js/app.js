@@ -547,63 +547,63 @@ function renderMediaGuide() {
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
       </div>
       <h4 class="guide-title">Prova de Toga & Family Day (Estúdio SP)</h4>
-      <p class="guide-desc">Marcado para <strong>${pt ? pt.data : "12/12/2026"}</strong> pela manhã no campus.</p>
+      <p class="guide-desc">ADS abre às <strong>09h00 (chegar 08h45)</strong> em <strong>12/12/2026</strong> no Espaço Multicultural.</p>
       
       <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
-        <p>• <strong>No Campus (12/12 às 09h00):</strong> Programar-se obrigatoriamente para as 09h00. Grade de minutos sai na semana do evento. Até 8 convidados por formando (crianças até 3 anos não contam). <span style="color:var(--accent-rose); font-weight:700;">Animais são PROIBIDOS no campus.</span></p>
-        <p>• <strong>Salão, Barbearia & Maquiagem:</strong> Agendar serviços cedo no sábado (ou barbearia/corte na sexta) para estar no campus pontualmente.</p>
-        <p>• <strong>Family Day (Estúdio SP):</strong> Duração de 1 hora, permite até 10 familiares + 01 pet (incluso 5 fotos digitais tratadas).</p>
-        <p>• <strong>Local Estúdio:</strong> Rua Silva Jardim, 151 - Bairro Bela Vista (Porto Alegre).</p>
-        <p>• <strong>Agendamento:</strong> WhatsApp (51) 98210-0021.</p>
+        <p>• <strong>No Campus (12/12 • 09h às 13h):</strong> Espaço Multicultural (ao lado da Biblioteca). Profs ADS às 10h00. Até 8 acompanhantes (<strong>4 poses</strong>; crianças até 5 anos não contam). Familiares deixam o local após as fotos. <span style="color:var(--accent-rose); font-weight:700;">Proibido pets e bebidas alcoólicas. Sem isenção de estacionamento.</span></p>
+        <p>• <strong>Fotos & Sorteio:</strong> Fotos liberadas em <strong>até 20 dias corridos</strong> (até 01/01/2027). No dia 12/12 haverá o <strong>sorteio do orador</strong> da Colação!</p>
+        <p>• <strong>Family Day (Estúdio SP):</strong> Duração de 1 hora, até 10 familiares + 01 pet (5 fotos digitais tratadas). Rua Silva Jardim, 151 - Bela Vista (POA) • Whats: (51) 98210-0021.</p>
       </div>
 
       <div style="margin-top: 0.85rem; font-size: 0.8rem; color: var(--text-muted);">
-        <strong style="color:var(--accent-amber);">Regras do Fotógrafo Particular:</strong>
+        <strong style="color:var(--accent-amber);">Regras do Fotógrafo Particular (Oficial 01/12):</strong>
         <ul style="padding-left:1.2rem; margin-top:0.35rem;">
-          <li>Prioridade absoluta aos fotógrafos da produtora.</li>
-          <li>Não pode atrasar o cronograma da foto oficial da turma.</li>
-          <li>Canudo/chapéu oficial é exclusivo da SP; fotógrafo particular deve levar o dele.</li>
+          <li>Prioridade absoluta à produtora oficial; fotos particulares <strong>somente nos intervalos</strong>.</li>
+          <li><strong>Proibido</strong> usar cenários ou estúdios da produtora (sala de togas e estúdio são restritos).</li>
+          <li>Não se afaste da turma: se faltar na chamada coletiva, a foto será feita <strong>mesmo sem você</strong>.</li>
+          <li>Barrete/canudo oficial é exclusivo da SP; fotógrafo particular deve levar os seus.</li>
+          <li>Por ser em área pública, podem aparecer transeuntes ao fundo das fotos.</li>
         </ul>
       </div>
     </div>
 
-    <!-- Guia de Vestimenta Oficial dos Formandos e Familiares (12/12) -->
+    <!-- Guia de Vestimenta & Preparação Oficial (12/12) -->
     <div class="glass-panel guide-card" style="border-color: rgba(245, 158, 11, 0.4); background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, rgba(15,23,42,0.95) 100%);">
       <div class="guide-icon" style="background: rgba(245, 158, 11, 0.2); color: var(--accent-amber);">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path></svg>
       </div>
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem;">
-        <h4 class="guide-title" style="color: var(--accent-amber); margin-bottom:0;">Vestimenta & Preparação (12/12)</h4>
-        <span style="background:rgba(245,158,11,0.2); color:var(--accent-amber); font-size:0.75rem; padding:0.15rem 0.5rem; border-radius:var(--radius-sm); font-weight:700;">OFICIAL SP</span>
+        <h4 class="guide-title" style="color: var(--accent-amber); margin-bottom:0;">Vestimenta, Make & Checklist (12/12)</h4>
+        <span style="background:rgba(245,158,11,0.2); color:var(--accent-amber); font-size:0.75rem; padding:0.15rem 0.5rem; border-radius:var(--radius-sm); font-weight:700;">OFICIAL 01/12</span>
       </div>
-      <p class="guide-desc">Orientações de roupas, cuidados estéticos e logística para o sábado pela manhã.</p>
+      <p class="guide-desc">Regras do comunicado oficial Unilasalle + SP Produtora para formandos e familiares.</p>
 
       <div style="margin-top:0.75rem; font-size:0.85rem; line-height:1.6; color:var(--text-secondary);">
-        <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-amber); margin-bottom:0.65rem;">
-          <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
-            ⏰ Horário, Salão e Deslocamento:
-          </strong>
-          <p style="margin-bottom:0.25rem;">• <strong>Chegada às 09h00:</strong> Grade exata sai na semana do evento. Todos devem se programar para 09h00 em ponto.</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Salão/Barbearia/Maquiagem:</strong> Agendar cedo no sábado para já chegar pronto no campus.</p>
-          <p style="margin:0;">• <strong>Região Metropolitana:</strong> Calcular trânsito da BR-116 e estacionamento com antecedência.</p>
-        </div>
-
         <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-cyan); margin-bottom:0.65rem;">
           <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
-            🎓 Formandos de ADS:
+            🎓 Formandos de ADS (Traje & Calçados):
           </strong>
-          <p style="margin-bottom:0.25rem;">• <strong>Calça e Calçados:</strong> Preferencialmente pretos fechados sob a toga.</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Sob a Toga:</strong> Roupa leve devido ao calor de dezembro.</p>
-          <p style="margin:0;">• <strong>Camiseta de Turma:</strong> Quem comprar agora pelo portal não receberá a tempo. Quem tiver camiseta leva; quem não tiver vai com roupa neutra sob a toga.</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Calça, Meias e Sapatos:</strong> Pretos fechados sob a toga (<strong>proibido apenas roupa íntima sob a toga</strong>).</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Camiseta:</strong> Camiseta da turma ou <strong>camiseta preta lisa</strong> para foto sem toga.</p>
+          <p style="margin:0;">• <strong>Salto vs Conforto:</strong> Leve calçado confortável/rasteirinha para deslocamento; coloque salto alto apenas na hora das fotos.</p>
+        </div>
+
+        <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-amber); margin-bottom:0.65rem;">
+          <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
+            💄 Maquiagem, Penteado & Lanches:
+          </strong>
+          <p style="margin-bottom:0.25rem;">• <strong>Maquiagem Diurna:</strong> Acabamento fosco, <strong>SEM iluminador em excesso</strong>; evitar tons muito coloridos (levar itens para retoque).</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Penteado:</strong> Abaixo da altura das orelhas, sem grampos/acessórios pontiagudos (conforto com o barrete).</p>
+          <p style="margin:0;">• <strong>Alimentação & Bens:</strong> Leve água e lanche (sem venda no campus). Produtora não se responsabiliza por bens pessoais.</p>
         </div>
 
         <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-emerald);">
           <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
-            👨‍👩‍👧‍👦 Familiares e Convidados:
+            👨‍👩‍👧‍👦 Familiares & Acessibilidade:
           </strong>
-          <p style="margin-bottom:0.25rem;">• <strong>Estilo Livre:</strong> Casual elegante, esporte fino, neutro ou pilchado tradicional.</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Limite no Campus:</strong> Até 8 convidados (crianças até 3 anos não contam).</p>
-          <p style="margin:0;">• <strong>Animais:</strong> Proibidos no campus (permitidos apenas no Family Day do estúdio).</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Estilo Livre:</strong> Até 8 acompanhantes (crianças até 5 anos não contam). 4 poses/combinações.</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Pós-Fotos:</strong> Familiares devem deixar o local após suas fotos; formandos ficam até ~13h.</p>
+          <p style="margin:0;">• <strong>Cadeira de Rodas:</strong> Solicitar previamente em <code>eventos@unilasalle.edu.br</code>.</p>
         </div>
       </div>
     </div>
@@ -792,22 +792,30 @@ function closeModal() {
    15. UTILITÁRIOS: COPIAR RESUMO WHATSAPP & TOAST
    ========================================================================== */
 window.copyWhatsSummary = function() {
-  const text = `🎓 *PORTAL DA FORMATURA ADS 2026/2 - RESUMO ATUALIZADO* 🚀
-  
-📍 *Próximo Marco: APITAÇO DE ADS*
-🗓 Data: Segunda-feira, 16/11 às 19h (Chegar às 18h30)
-📌 Ponto de Encontro: Sala Google
-👨‍🏫 Paraninfo: Prof. Mozart Lemos (Prédio 15, Sala 801)
-👩‍🏫 Homenageada: Tutora Priscila Gonçalves (Prédio 1, 6º andar)
-🔔 Trazer apitos próprios! A produtora levará fantasias e fará as fotos.
+  const text = `🎓 *PORTAL DA FORMATURA ADS 2026/2 - RESUMO ATUALIZADO (01/12)* 🚀
 
-🗳 *VOTAÇÃO URGENTE DO VÍDEO DOS PAIS (Até 20/11)*
-Decisão entre Modelo Árvore (Digital) vs Modelo Cartaz (Presencial na Prova de Togas).
+📸 *PRÓXIMO MARCO: PROVA DE TOGAS (ADS ABRE O EVENTO!)*
+🗓 Data: Sábado, 12/12/2026
+⏰ Horário ADS: *09h00* (Chegar às *08h45* — 15 min antes!)
+👨‍🏫 Professores ADS (Paraninfo e Homenageada): *10h00*
+⏳ Previsão de término geral: *13h00*
+📍 Local: *Espaço Multicultural* (ao lado da Biblioteca — Av. Victor Barreto, 2288, Canoas)
 
-📸 *PROVA DE TOGAS:* 12/12 pela manhã
-🎵 *PRAZO MÚSICA & FOTO:* 24/01/2027
+👔 *VESTIMENTA, MAKE & ORIENTAÇÕES OFICIAIS:*
+• Formandos: calça, meias e sapatos pretos + camiseta preta lisa (se sem camiseta da turma). Proibido apenas roupa íntima sob a toga.
+• Calçados: leve sapato confortável/rasteirinha para deslocamento (salto só nas fotos).
+• Make & Cabelo: chegar pronto! Acabamento fosco, SEM iluminador em excesso; penteado abaixo das orelhas (por causa do barrete).
+• Familiares: até 8 acompanhantes (4 poses; crianças até 5 anos NÃO contam). Saem após suas fotos; formandos ficam até ~13h.
+• Atenção: levar água e lanche (sem venda no campus); NÃO há isenção de estacionamento; proibido pets e álcool; haverá *sorteio do orador*!
 
-Acesse todos os detalhes, links e avisos no portal oficial dos formandos de ADS!`;
+🌳 *VÍDEO DOS FAMILIARES (MODELO ÁRVORE DIGITAL):*
+• Venceu por 21 x 12! O cronograma da SP Produtora para TI+Engenharias NÃO tem cartaz A3 no dia 12/12. Envio das fotos + música MP3 no portal SP até *24/01/2027*.
+
+📷 *Fotos da Prova de Toga:* liberadas em até 20 dias corridos!
+🎓 *Colação de Grau:* 06/03/2027 às 15h (Ensaio Geral: 03/03 às 19h)
+
+🌐 Acesse o portal oficial e baixe o Comunicado PDF completo:
+https://comissao-ads-lasalle2026-2.github.io/Deploy-2026-Formatura/`;
 
   navigator.clipboard.writeText(text).then(() => {
     showToast("📋 Resumo copiado para a área de transferência! Cole no WhatsApp.");

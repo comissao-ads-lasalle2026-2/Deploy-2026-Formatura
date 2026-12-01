@@ -1,6 +1,6 @@
 # 🚀 HANDOVER DO PROJETO: PORTAL FORMATURA ADS 2026/2 (UNILASALLE)
 > **Instruções para o Antigravity / Desenvolvedor ao abrir este projeto no Linux**  
-> *Data do Handover: 30 de Novembro de 2026 (Pós-Sincronização WhatsApp 19/11 a 30/11)*  
+> *Data do Handover: 01 de Dezembro de 2026 (Pós-E-mail Oficial Unilasalle & SP Produtora)*  
 > *Branch Principal:* `main`  
 > *Repositório Oficial:* `https://github.com/comissao-ads-lasalle2026-2/Deploy-2026-Formatura.git`  
 > *Deploy em Produção (GitHub Pages):* [https://comissao-ads-lasalle2026-2.github.io/Deploy-2026-Formatura/](https://comissao-ads-lasalle2026-2.github.io/Deploy-2026-Formatura/)
@@ -39,10 +39,11 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 │   │   └── style.css           # Design System completo: Glassmorphism, temas, animações neon e responsividade mobile
 │   └── js/
 │       ├── data.js             # Base oficial estática curada (cronograma ADS, regras de togas, músicas, FAQ, paraninfos)
-│       ├── data.json           # Feed dinâmico de avisos extraídos do WhatsApp pelo script Python (atualizado até 30/11)
-│       ├── app.js              # Lógica da aplicação (timer regressivo, filtros, checklist, simulador de orçamento, votação com voto único, hash SHA-256)
-│       └── arcade.js           # Easter Egg Retrô: Cyber Pinball 2026 e Bomber-ADS com física e Web Audio API
-├── docs/                       # Central de Documentos Oficiais da Formatura (PDFs para download direto)
+│   │   ├── data.json           # Feed dinâmico de avisos extraídos do WhatsApp e e-mails oficiais (atualizado até 01/12)
+│   │   ├── app.js              # Lógica da aplicação (timer regressivo, filtros, checklist, simulador de orçamento, votação com voto único, hash SHA-256)
+│   │   └── arcade.js           # Easter Egg Retrô: Cyber Pinball 2026 e Bomber-ADS com física e Web Audio API
+├── docs/                       # Central de Documentos Oficiais da Formatura (PDFs públicos livres de PII para download direto)
+│   ├── Comunicado_Prova_de_Toga_12_12_Unilasalle.pdf
 │   ├── Guia_Oficial_SP_Produtora_Acesso_FamilyDay.pdf
 │   ├── Orientacoes_Apitaco_ADS.pdf
 │   └── README.md
@@ -57,7 +58,7 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 
 ---
 
-## 📅 4. Calendário Oficial e Status Atualizado (Hoje: 30/11/2026)
+## 📅 4. Calendário Oficial e Status Atualizado (Hoje: 01/12/2026)
 
 1. **APITAÇO OFICIAL DE ADS:**
    - **Status:** **REALIZADO COM SUCESSO EM 16/11/2026**.
@@ -66,28 +67,34 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 2. **ENQUETE: VÍDEO DE HOMENAGEM AOS FAMILIARES:**
    - **Status:** **ENCERRADA EM 20/11/2026 (Confirmada em 25/11 pela SP Produtora)**.
    - **Vencedor Oficial:** **Modelo Árvore Genealógica (100% Digital)** por **21 a 12 votos** na contagem individual da solenidade.
-   - **Efeito Prático:** Nenhum formando precisará confeccionar ou levar cartaz A3 no dia da Prova de Togas. Cada formando subirá suas fotos em JPG diretamente no portal da produtora até **24/01/2027**.
+   - **Nota sobre E-mail de 01/12:** O Comunicado PDF padrão da Unilasalle menciona "cartaz A3" (texto institucional genérico), porém o **Cronograma Oficial da SP Produtora específico para TI + Engenharias** (anexo ao mesmo e-mail) já **NÃO possui etapa de gravação com cartaz**, confirmando o Modelo Árvore Digital (upload até **24/01/2027**).
 
 3. **EXAME DO ENADE 2026:**
    - **Status:** **REALIZADO EM 29/11/2026**.
 
-4. **PROVA DE TOGAS NO CAMPUS (PRÓXIMO MARCO IMEDIATO):**
-   - **Data:** Sábado, **12/12/2026** (período da manhã, a partir das 09h00).
-   - **Horário:** Todos devem se programar para chegar às **09h00**. A Unilasalle enviará a grade de minutos de cada turma na semana do evento.
-   - **Vestimenta dos Formandos (Orientações de 30/11):** Calça e calçados pretos fechados (para não destoar da toga). Camiseta do curso (ou lisa combinada) para quem for participar da foto de camiseta pós-toga. Quem não for participar pode ir com roupa leve por baixo da toga devido ao calor.
-   - **Vestimenta dos Familiares:** Roupa livre no contexto familiar (tons neutros, preto/branco ou social leve).
-   - **Convidados:** Até 8 pessoas no campus. **Crianças de até 3 anos NÃO contam no limite**.
-   - **Horário e Grade por Turma:** A grade com minutos exatos por curso sairá na **semana do evento**. **Orientação oficial da SP Produtora (Paola Vieira):** Todos os formandos e familiares devem se programar para **chegar às 09h00 impreterivelmente**. A variação posterior servirá apenas como margem de folga.
-   - **Salão de Beleza, Barbearia e Maquiagem:** Como é num sábado pela manhã, agendar com antecedência serviços de cabelo, penteado e maquiagem para o primeiro horário do dia (ou barbearia/corte de cabelo na sexta-feira, véspera).
-   - **Deslocamento Metropolitano:** Formandos e familiares vindos de Porto Alegre e demais cidades vizinhas devem calcular tempo extra de trânsito na BR-116 e estacionamento no campus.
-   - **Vestimenta dos Formandos de ADS:**
-     - Calça e calçados **pretos fechados** obrigatórios por baixo da toga.
-     - Roupa leve e fresca sob a toga devido ao calor de dezembro (para quem não fizer foto de camiseta).
-     - **Camisetas de Turma:** Pedidos feitos agora pelo portal **não ficarão prontos a tempo para 12/12** devido ao prazo de confecção. Quem já tem leva para a foto descontraída; quem não tem pode usar roupa neutra.
-   - **Vestimenta dos Familiares e Convidados:** Traje livre dentro do estilo da família (casual elegante, esporte fino, tons neutros, preto/branco ou pilchado tradicional gaúcho).
-   - **Limite de Convidados no Campus:** Até **8 pessoas** por formando. Crianças de até 3 anos **não contam** no limite.
-   - **Pets:** Expressamente **proibida a entrada de animais no campus**. Pets são permitidos exclusivamente no estúdio da produtora no Family Day.
-   - **Family Day no Estúdio:** 1 hora de ensaio, até 10 familiares e 1 pet (incluso 5 fotos digitais tratadas). Agendamento pelo WhatsApp: `(51) 98210-0021`.
+4. **PROVA DE TOGAS NO CAMPUS (PRÓXIMO MARCO IMEDIATO — GRADE OFICIAL 01/12):**
+   - **Data:** Sábado, **12/12/2026**, das **09h00 às 13h00** (previsão).
+   - **Local de Encontro:** **Espaço Multicultural** (ao lado da Biblioteca — Av. Victor Barreto, 2288, Centro, Canoas/RS).
+   - **Grade Oficial de Chegada (sem exposição de nomes de alunos por privacidade):**
+     - **09h00 (Chegar 08h45 — 15 min antes):** **ADS (10 formandos)** — Professores ADS chegam às **10h00** *(reforçar convite ao Paraninfo e Homenageada!)*.
+     - **09h30:** Ciência da Computação (6), Gestão da TI (1), Ciência de Dados (2), Eng. Civil (3), Eng. Elétrica (1), Eng. Mecânica (2) — Profs às **10h30**.
+     - **10h00:** Engenharia de Produção (16) + 1 formanda de Administração — Profs às **11h30**.
+     - *Privacidade:* O PDF `12.12.26 - CRONOGRAMA DA PT - TI+ENGENHARIAS.pdf` contém a lista nominal dos formandos e por isso **NÃO foi adicionado à pasta pública `docs/`**; apenas o `Comunicado_Prova_de_Toga_12_12_Unilasalle.pdf` (sem nomes) foi publicado.
+   - **Roteiro Oficial:** Colocação da toga, fotos externas com familiares (4 poses/combinações), fotos individuais (poltrona/estúdio e externas), Teaser, fotos/vídeo da Turma de Toga + Professores, vídeo *Save the Date*, foto de camiseta (opcional, área externa) e **sorteio do orador da Colação de Grau**.
+   - **Vestimenta, Maquiagem, Penteado & Calçados:**
+     - Roupas leves, preferencialmente **calça preta, sapatos e meias pretas** (**proibido usar apenas roupas íntimas sob a toga**).
+     - Sem camiseta da turma personalizada: usar **camiseta preta lisa**.
+     - Calçado confortável/rasteirinha para deslocamento; salto alto apenas na hora das fotos.
+     - Maquiagem diurna com acabamento mais **fosco**, **SEM iluminador em excesso**, evitando tons muito coloridos (chegar pronto; levar itens para retoque).
+     - Penteados feitos **da altura das orelhas para baixo**, sem grampos/piercings/acessórios pontiagudos (conforto com o barrete).
+   - **Familiares, Alimentação, Estacionamento & Regras:**
+     - Até **8 acompanhantes** por formando (**crianças de até 5 anos NÃO contam** no limite). Familiares aguardam na área externa e **devem ir embora após suas fotos**.
+     - **NÃO haverá isenção de tarifa de estacionamento**; **NÃO haverá venda de alimentos/bebidas no campus** (levar água e lanches leves!).
+     - Acessibilidade: solicitar cadeira de rodas previamente via `eventos@unilasalle.edu.br`. Em caso de chuva, o Setor de Eventos confirmará a data.
+     - Participação exige contrato da Colação Presencial assinado e pago. **Proibido pets e bebidas alcoólicas.** Produtora não se responsabiliza por bens pessoais.
+     - **Fotógrafos particulares:** Apenas nos intervalos; proibido usar cenários/estúdios da produtora; se faltar na chamada coletiva, a foto é feita mesmo com ausência.
+   - **Prazo das Fotos:** Disponibilizadas em **até 20 dias corridos** após o evento (previsão: até **01/01/2027**).
+   - **Family Day no Estúdio SP:** 1 hora de ensaio, até 10 familiares e 1 pet (5 fotos digitais tratadas). Agendamento: `(51) 98210-0021`.
 
 5. **PRAZO FINAL DE MÍDIAS NO PORTAL DA SP PRODUTORA:**
    - **Data Limite:** **24/01/2027**.
@@ -96,13 +103,8 @@ PORTAL INFORMACOES FORMATURA (ADS)/
    - **Aviso Importante:** Desconsiderar qualquer valor de R$ 0,01 exibido no auto-cadastro do portal da SP Produtora.
 
 6. **COLAÇÃO DE GRAU PRESENCIAL:**
-   - **Data:** **06/03/2027 às 15h00** (Ensaio geral: 03/03 às 19h00).
-   - **Ponto de Encontro:** **Sala Google**.
-   - **Paraninfo Escolhido:** Prof. Mozart Lemos de Siqueira (Prédio 15, Sala 801).
-   - **Homenageada Escolhida:** Tutora Priscila Gonçalves (Prédio 1, 6º andar).
-   - **Traje/Acessórios:** Levar apitos próprios! A produtora levará fantasias e fará a cobertura fotográfica.
-
----
+   - **Data:** **06/03/2027 às 15h00** (Celebração Ecumênica: 02/03; Ensaio Geral: 03/03 às 19h00).
+   - **Pacote:** Standard com Quadro (R$ 1.200,00).
 
 ---
 

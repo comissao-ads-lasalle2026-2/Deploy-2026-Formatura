@@ -1,7 +1,7 @@
 {
-  "ultima_sincronizacao": "30/11/2026 às 11:45",
-  "arquivo_origem": "chat.md",
-  "total_avisos_filtrados": 41,
+  "ultima_sincronizacao": "01/12/2026 às 17:40 (E-mail Oficial Unilasalle & SP Produtora)",
+  "arquivo_origem": "Comunicado_Prova_de_Toga_12_12_Unilasalle.pdf + Cronograma_PT_SP",
+  "total_avisos_filtrados": 43,
   "avisos": [
     {
       "id": "msg-10",
@@ -321,6 +321,26 @@
       "tag": "Produtora",
       "titulo": "Grade da Prova de Togas sai na semana do evento; programem-se para chegar às 09h00 (Salão/Barbearia e Deslocamento)",
       "conteudo": "A grade de horários exatos de cada turma sai somente na semana do evento. Para organização (agendamento antecipado de salão, cabelo, maquiagem e barbearia para o sábado de manhã, e deslocamento de cidades da Região Metropolitana), todos os formandos e familiares devem se programar como se precisassem chegar impreterivelmente às 09h00. A variação de horário posterior servirá como margem de segurança.",
+      "relevanteAds": true
+    },
+    {
+      "id": "msg-42",
+      "data": "01 de dezembro de 2026",
+      "hora": "17:32",
+      "autor": "Setor de Eventos Unilasalle & SP Produtora",
+      "tag": "ADS Exclusivo",
+      "titulo": "GRADE OFICIAL 12/12: ADS abre a Prova de Togas às 09h00 (chegar 08h45) no Espaço Multicultural!",
+      "conteudo": "E-mail oficial recebido com os PDFs do Cronograma (SP Produtora) e Comunicado (Unilasalle): ADS (10 formandos) inicia às 09h00 (chegar 15 min antes, 08h45) no Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288). Professores de ADS chegam às 10h00; previsão de término 13h00. Até 8 acompanhantes (4 poses; crianças até 5 anos não contam; familiares saem após suas fotos). Haverá sorteio do orador! Levar água/lanches (sem venda no campus), não há isenção de estacionamento, evitar iluminador em excesso na maquiagem, penteados abaixo das orelhas (por causa do barrete) e sapato confortável para deslocamento. Fotos liberadas em até 20 dias corridos.",
+      "relevanteAds": true
+    },
+    {
+      "id": "msg-43",
+      "data": "01 de dezembro de 2026",
+      "hora": "17:35",
+      "autor": "Comissão ADS",
+      "tag": "Votação",
+      "titulo": "Esclarecimento sobre Cartaz A3 no e-mail da Unilasalle: Nossa turma segue o Modelo Árvore (Digital)",
+      "conteudo": "O comunicado PDF da Unilasalle usa texto padrão mencionando cartaz A3, mas o Cronograma específico da SP Produtora para TI + Engenharias (anexo ao mesmo e-mail) já NÃO inclui etapa de cartaz no roteiro oficial de 7 etapas — confirmando a vitória do Modelo Árvore (100% Digital, 21 x 12 votos), com envio das fotos no portal até 24/01/2027.",
       "relevanteAds": true
     }
   ]
