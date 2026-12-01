@@ -18,6 +18,18 @@ Esta pasta foi criada para armazenar todos os arquivos e documentos para downloa
 
 ---
 
+## 📄 Documentos Publicados Atualmente
+
+| Arquivo | Data | Emissor |
+| :--- | :--- | :--- |
+| `Comunicado_Prova_de_Toga_12_12_Unilasalle.pdf` | 01/12/2026 | Setor de Eventos Unilasalle |
+| `Guia_Oficial_SP_Produtora_Acesso_FamilyDay.pdf` | 17/11/2026 | SP Produtora de Formaturas |
+| `Orientacoes_Apitaco_ADS.pdf` | 17/11/2026 | Setor de Eventos Unilasalle |
+
+> 🔒 **Diretriz de Privacidade:** Nunca publicar nesta pasta PDFs ou planilhas que contenham listas nominais de formandos, CPFs, telefones ou e-mails pessoais (ex.: o cronograma nominal `12.12.26 - CRONOGRAMA DA PT - TI+ENGENHARIAS.pdf` é mantido apenas localmente, extraindo-se somente horários e orientações gerais para o portal).
+
+---
+
 ### 📋 Como cadastrar um novo documento no Portal:
 No arquivo `assets/js/data.js`, dentro da lista `documentosOficiais`, basta adicionar o item:
 ```javascript
