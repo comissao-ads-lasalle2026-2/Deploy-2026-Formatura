@@ -35,7 +35,7 @@ const GRADUATION_DATA = {
       tipo: "warning", // danger, warning, info
       badge: "GRADE OFICIAL DIVULGADA • 12/12",
       titulo: "ADS Abre a Prova de Togas às 09h00 no Espaço Multicultural (Chegar 08h45)",
-      descricao: "Confirmado no e-mail oficial de 01/12! ADS (10 formandos) inicia às 09h00 (chegar 15 min antes), com professores chegando às 10h00 e previsão de término às 13h00. Local: Espaço Multicultural (ao lado da Biblioteca). Leve água/lanches (não haverá venda no campus) e atenção: não há isenção de estacionamento.",
+      descricao: "Confirmado no e-mail oficial de 01/12! ADS (10 formandos) inicia às 09h00 (chegar às 08h45), com professores de ADS às 10h00. Os formandos ficam até concluir o roteiro da turma (13h00 é o fim geral de todos os 8 cursos). Local: Espaço Multicultural (ao lado da Biblioteca). Leve água/lanches e atenção: não há isenção de estacionamento.",
       linkAcao: "#midia",
       textoAcao: "Ver Cronograma & Regras"
     },
@@ -61,7 +61,7 @@ const GRADUATION_DATA = {
 
   // Destaques e estatísticas rápidas
   estatisticas: [
-    { label: "Horário ADS (12/12)", valor: "09h00 (Chegar 08h45)", detalhe: "Profs ADS: 10h • Fim: ~13h" },
+    { label: "Horário ADS (12/12)", valor: "09h00 (Chegar 08h45)", detalhe: "Profs ADS: 10h • Fim geral: ~13h" },
     { label: "Local de Encontro", valor: "Espaço Multicultural", detalhe: "Ao lado da Biblioteca" },
     { label: "Vídeo Homenagem", valor: "Árvore Digital", detalhe: "Sem cartaz A3 no dia 12/12" },
     { label: "Colação de Grau", valor: "06/03 às 15h", detalhe: "Ensaio: 03/03 às 19h" }
@@ -91,7 +91,7 @@ const GRADUATION_DATA = {
       id: "prova-togas",
       titulo: "Contagem Regressiva: Prova de Togas ADS — Espaço Multicultural (12/12 às 09h)",
       dataAlvo: "2026-12-12T09:00:00-03:00",
-      descricao: "Turma ADS (10 formandos) abre às 09h00 (chegar 08h45) no Espaço Multicultural (ao lado da Biblioteca). Professores de ADS às 10h00. Até 8 familiares (crianças até 5 anos não contam). Previsão de término: 13h00.",
+      descricao: "Turma ADS (10 formandos) abre às 09h00 (chegar 08h45) no Espaço Multicultural (ao lado da Biblioteca). Professores de ADS às 10h00. Até 8 familiares (crianças até 5 anos não contam). Formandos ficam até concluir o roteiro da turma (fim geral de todos os cursos: ~13h00).",
       estatisticaValor: "Prova de Togas ADS",
       estatisticaDetalhe: "12/12 às 09h (Chegar 08h45)",
       linkAcao: "#midia"
@@ -181,7 +181,7 @@ const GRADUATION_DATA = {
       id: 6,
       titulo: "Prova de Togas Oficial (Turma ADS abre às 09h00)",
       data: "12/12/2026",
-      hora: "09:00 às 13:00 (Chegar às 08:45)",
+      hora: "ADS às 09:00 (Chegar 08:45) • Fim geral dos 8 cursos: ~13:00",
       status: "atual",
       badge: "PRÓXIMO MARCO • 12/12",
       resumo: "Local: Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288). ADS (10 formandos) entra às 09h00; Professores ADS às 10h00. Inclui fotos individuais, com até 8 familiares (4 poses; crianças até 5 anos não contam), teaser, save the date, foto de turma e sorteio do orador! Levar água/lanche; não há isenção de estacionamento.",
@@ -353,7 +353,7 @@ const GRADUATION_DATA = {
   // Prova de Togas e Regras de Fotógrafo Particular (Atualizado com E-mail Oficial de 01/12/2026)
   provaToga: {
     data: "12 de Dezembro de 2026 (Sábado)",
-    horario: "Turma ADS: 09h00 (Chegar com 15 min de antecedência — 08h45) | Término previsto: 13h00",
+    horario: "Turma ADS: 09h00 (Chegar 08h45) | Formandos ficam até concluir o roteiro da turma (fim geral de todos os 8 cursos: ~13h00)",
     localEncontro: "Espaço Multicultural (ao lado da Biblioteca da Universidade La Salle)",
     enderecoCampus: "Avenida Victor Barreto, 2288, Centro, Canoas/RS",
     estacionamento: "NÃO haverá isenção da tarifa de estacionamento no dia do evento.",
@@ -380,7 +380,7 @@ const GRADUATION_DATA = {
     convidadosCampus: "Até 8 acompanhantes por formando (4 poses/combinações nas fotos). Crianças de até 5 anos NÃO contam no limite (regra oficial do comunicado Unilasalle). Após concluírem suas fotos, familiares devem deixar o local.",
     localCampus: "Espaço Multicultural — Av. Victor Barreto, 2288, Canoas/RS (PROIBIDA a entrada de animais e consumo de bebidas alcoólicas)",
     organizacaoSabado: {
-      chegadaCampus: "08h45 no Espaço Multicultural (Turma ADS inicia pontualmente às 09h00; previsão de término às 13h00)",
+      chegadaCampus: "08h45 no Espaço Multicultural (Turma ADS inicia pontualmente às 09h00; 13h00 é o encerramento geral de todos os 8 cursos juntos)",
       avisoGrade: "Grade oficial confirmada em 01/12: ADS às 09h00, demais TI/Engenharias às 09h30 e Eng. Produção às 10h00. Professores de ADS chegam às 10h00 (reforçar convite ao Paraninfo e Homenageada!).",
       salaoBarbearia: "Maquiagem e cabelo são de responsabilidade de cada formando (chegar pronto!). Para maquiagem diurna, usar acabamento mais fosco e NÃO exagerar no 'iluminador'; olhos podem ser marcados evitando tons muito coloridos (levar itens para retoque). Penteados devem ser feitos da altura das orelhas para baixo, evitando grampos, piercings e acessórios pontiagudos que incomodem com o barrete.",
       deslocamentoMetropolitano: "Antecipe a saída para chegar às 08h45 no Espaço Multicultural (Av. Victor Barreto, 2288). Atenção: NÃO haverá isenção da tarifa de estacionamento no dia do evento.",
@@ -644,8 +644,8 @@ const GRADUATION_DATA = {
   // Perguntas Frequentes (FAQ)
   faq: [
     {
-      pergunta: "Qual o horário exato de ADS e o local de encontro na Prova de Togas (12/12)?",
-      resposta: "ADS é a primeira turma do dia! Os 10 formandos de ADS iniciam pontualmente às 09h00 (chegar com 15 min de antecedência, às 08h45) no Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288, Centro, Canoas/RS). Os professores de ADS (Paraninfo e Homenageada) chegam às 10h00. Previsão de término geral: 13h00. Atenção: NÃO haverá isenção de tarifa de estacionamento."
+      pergunta: "Qual o horário exato de ADS e precisamos ficar até as 13h00?",
+      resposta: "ADS é a primeira turma do dia! Os 10 formandos de ADS iniciam pontualmente às 09h00 (chegar às 08h45) no Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288, Centro, Canoas/RS) e os professores de ADS chegam às 10h00. O horário de 13h00 que consta no PDF da SP Produtora é a previsão de encerramento GERAL de todos os 8 cursos juntos (Eng. de Produção só começa às 10h com professores às 11h30). Os formandos de ADS não saem junto com os familiares após a 1ª etapa, mas permanecem apenas até concluir todas as etapas do roteiro da turma (tendendo a encerrar antes das 13h, salvo necessidade no sorteio do orador). Atenção: NÃO haverá isenção de tarifa de estacionamento."
     },
     {
       pergunta: "O e-mail da Unilasalle falou de cartaz A3 — preciso levar cartaz no dia 12/12?",
@@ -656,8 +656,8 @@ const GRADUATION_DATA = {
       resposta: "Formandos: roupas leves, preferencialmente calça preta, sapatos e meias pretas (PROIBIDO usar apenas roupas íntimas sob a toga). Para foto de turma sem toga sem camiseta personalizada, usar camiseta preta lisa. Levar calçado confortável/rasteirinha para deslocamento (quem quiser salto alto nas fotos deve trocá-lo só na hora dos cliques). Maquiagem diurna com acabamento mais fosco, SEM iluminador em excesso e evitar tons muito coloridos (levar itens para retoque). Penteados feitos da altura das orelhas para baixo, evitando grampos, piercings e acessórios pontiagudos por causa do barrete. Familiares: traje livre no estilo da família."
     },
     {
-      pergunta: "Crianças contam no limite de convidados? Os familiares ficam até as 13h?",
-      resposta: "São permitidos até 8 acompanhantes por formando (com 4 poses/combinações nas fotos). Conforme comunicado oficial da Unilasalle (01/12), crianças de até 5 anos NÃO contam no limite. Após realizarem suas fotos externas, os familiares devem ir embora / deixar o local, enquanto os formandos permanecem até o final do roteiro (~13h). Caso algum familiar precise de cadeira de rodas, solicitar previamente em eventos@unilasalle.edu.br."
+      pergunta: "Crianças contam no limite de convidados? Os familiares ficam até o final?",
+      resposta: "São permitidos até 8 acompanhantes por formando (com 4 poses/combinações nas fotos). Conforme comunicado oficial da Unilasalle (01/12), crianças de até 5 anos NÃO contam no limite. Após realizarem suas fotos externas, os familiares devem ir embora / deixar o local, enquanto os formandos permanecem até concluir todas as etapas do roteiro da turma (encerramento geral de todos os 8 cursos previsto para ~13h). Caso algum familiar precise de cadeira de rodas, solicitar previamente em eventos@unilasalle.edu.br."
     },
     {
       pergunta: "Vai ter comida/bebida à venda no campus? Quando saem as fotos da Prova de Togas?",

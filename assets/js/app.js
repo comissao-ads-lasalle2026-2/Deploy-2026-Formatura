@@ -550,7 +550,7 @@ function renderMediaGuide() {
       <p class="guide-desc">ADS abre às <strong>09h00 (chegar 08h45)</strong> em <strong>12/12/2026</strong> no Espaço Multicultural.</p>
       
       <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
-        <p>• <strong>No Campus (12/12 • 09h às 13h):</strong> Espaço Multicultural (ao lado da Biblioteca). Profs ADS às 10h00. Até 8 acompanhantes (<strong>4 poses</strong>; crianças até 5 anos não contam). Familiares deixam o local após as fotos. <span style="color:var(--accent-rose); font-weight:700;">Proibido pets e bebidas alcoólicas. Sem isenção de estacionamento.</span></p>
+        <p>• <strong>No Campus (12/12 • ADS às 09h00):</strong> Espaço Multicultural (ao lado da Biblioteca). Profs ADS às 10h00. Até 8 acompanhantes (<strong>4 poses</strong>; crianças até 5 anos não contam). Familiares deixam o local após as fotos; formandos ficam até concluir o roteiro da turma (encerramento geral de todos os 8 cursos previsto para 13h00). <span style="color:var(--accent-rose); font-weight:700;">Proibido pets e bebidas alcoólicas. Sem isenção de estacionamento.</span></p>
         <p>• <strong>Fotos & Sorteio:</strong> Fotos liberadas em <strong>até 20 dias corridos</strong> (até 01/01/2027). No dia 12/12 haverá o <strong>sorteio do orador</strong> da Colação!</p>
         <p>• <strong>Family Day (Estúdio SP):</strong> Duração de 1 hora, até 10 familiares + 01 pet (5 fotos digitais tratadas). Rua Silva Jardim, 151 - Bela Vista (POA) • Whats: (51) 98210-0021.</p>
       </div>
@@ -602,7 +602,7 @@ function renderMediaGuide() {
             👨‍👩‍👧‍👦 Familiares & Acessibilidade:
           </strong>
           <p style="margin-bottom:0.25rem;">• <strong>Estilo Livre:</strong> Até 8 acompanhantes (crianças até 5 anos não contam). 4 poses/combinações.</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Pós-Fotos:</strong> Familiares devem deixar o local após suas fotos; formandos ficam até ~13h.</p>
+          <p style="margin-bottom:0.25rem;">• <strong>Pós-Fotos:</strong> Familiares devem deixar o local após suas fotos; formandos ficam até concluir todas as etapas do roteiro da turma (encerramento geral de todos os cursos previsto para ~13h).</p>
           <p style="margin:0;">• <strong>Cadeira de Rodas:</strong> Solicitar previamente em <code>eventos@unilasalle.edu.br</code>.</p>
         </div>
       </div>
@@ -798,14 +798,14 @@ window.copyWhatsSummary = function() {
 🗓 Data: Sábado, 12/12/2026
 ⏰ Horário ADS: *09h00* (Chegar às *08h45* — 15 min antes!)
 👨‍🏫 Professores ADS (Paraninfo e Homenageada): *10h00*
-⏳ Previsão de término geral: *13h00*
+⏳ Encerramento geral (todos os 8 cursos): *~13h00* _(ADS fica apenas até concluir o roteiro da turma!)_
 📍 Local: *Espaço Multicultural* (ao lado da Biblioteca — Av. Victor Barreto, 2288, Canoas)
 
 👔 *VESTIMENTA, MAKE & ORIENTAÇÕES OFICIAIS:*
 • Formandos: calça, meias e sapatos pretos + camiseta preta lisa (se sem camiseta da turma). Proibido apenas roupa íntima sob a toga.
 • Calçados: leve sapato confortável/rasteirinha para deslocamento (salto só nas fotos).
 • Make & Cabelo: chegar pronto! Acabamento fosco, SEM iluminador em excesso; penteado abaixo das orelhas (por causa do barrete).
-• Familiares: até 8 acompanhantes (4 poses; crianças até 5 anos NÃO contam). Saem após suas fotos; formandos ficam até ~13h.
+• Familiares: até 8 acompanhantes (4 poses; crianças até 5 anos NÃO contam). Saem após suas fotos; formandos ficam até concluir o roteiro da turma.
 • Atenção: levar água e lanche (sem venda no campus); NÃO há isenção de estacionamento; proibido pets e álcool; haverá *sorteio do orador*!
 
 🌳 *VÍDEO DOS FAMILIARES (MODELO ÁRVORE DIGITAL):*
