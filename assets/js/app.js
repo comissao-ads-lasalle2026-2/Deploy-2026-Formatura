@@ -124,7 +124,11 @@ function renderAlerts() {
   const container = document.getElementById("alerts-container");
   if (!container || !GRADUATION_DATA.avisosUrgentes) return;
 
-  container.innerHTML = GRADUATION_DATA.avisosUrgentes.map(aviso => `
+  container.innerHTML = GRADUATION_DATA.avisosUrgentes.map(aviso => {
+    const isExternal = aviso.linkAcao && aviso.linkAcao.startsWith("http");
+    const targetAttrs = isExternal ? `target="_blank" rel="noopener"` : "";
+    const arrow = aviso.textoAcao.includes("↗") ? "" : " →";
+    return `
     <div class="alert-card ${aviso.tipo}">
       <div>
         <div class="alert-header">
@@ -133,9 +137,10 @@ function renderAlerts() {
         </div>
         <p class="alert-desc">${aviso.descricao}</p>
       </div>
-      <a href="${aviso.linkAcao}" class="alert-btn">${aviso.textoAcao} →</a>
+      <a href="${aviso.linkAcao}" ${targetAttrs} class="alert-btn">${aviso.textoAcao}${arrow}</a>
     </div>
-  `).join("");
+  `;
+  }).join("");
 }
 
 /* ==========================================================================
@@ -503,13 +508,17 @@ function renderMediaGuide() {
       <div class="guide-icon">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
       </div>
-      <h4 class="guide-title">Música de Entrada Individual (MP3)</h4>
-      <p class="guide-desc">Toca quando o seu nome for anunciado ao subir no palco (~30s).</p>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem; flex-wrap:wrap; gap:0.35rem;">
+        <h4 class="guide-title" style="margin-bottom:0;">Aba "Enviar Música" (MP3 Individual & Turma)</h4>
+        <span style="background:rgba(6,182,212,0.18); color:var(--accent-cyan); font-size:0.72rem; padding:0.15rem 0.5rem; border-radius:var(--radius-sm); font-weight:700;">NOVO 16/12</span>
+      </div>
+      <p class="guide-desc">Toca quando o seu nome for anunciado (~30s) + 1 música coletiva exclusiva de entrada para ADS!</p>
       
       <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
         <p>• <strong>Formato:</strong> ${midia.musicaIndividual.formato} (até ${midia.musicaIndividual.tamanhoMaximo})</p>
         <p>• <strong>Qualidade:</strong> ${midia.musicaIndividual.qualidadeRecomendada}</p>
         <p>• <strong>Configuração:</strong> ${midia.musicaIndividual.configuracao}</p>
+        <p>• <strong>Música da Turma ADS:</strong> Protocolo Unilasalle confirmado em 16/12 — cada turma terá <strong>uma música de entrada própria</strong> (alinhamento com a comissão).</p>
         <p>• <strong>Prazo limite:</strong> <span style="color:var(--accent-rose); font-weight:700;">${midia.prazoLimite}</span></p>
       </div>
 
@@ -541,69 +550,64 @@ function renderMediaGuide() {
       </div>
     </div>
 
-    <!-- Prova de Togas & Family Day Estúdio -->
-    <div class="glass-panel guide-card">
-      <div class="guide-icon">
+    <!-- Prova de Togas (Concluída) + Plataforma 360° & Family Day Estúdio -->
+    <div class="glass-panel guide-card" style="border-color: rgba(16, 185, 129, 0.35);">
+      <div class="guide-icon" style="background: rgba(16, 185, 129, 0.18); color: var(--accent-emerald);">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
       </div>
-      <h4 class="guide-title">Prova de Toga & Family Day (Estúdio SP)</h4>
-      <p class="guide-desc">ADS abre às <strong>09h00 (chegar 08h45)</strong> em <strong>12/12/2026</strong> no Espaço Multicultural.</p>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem; flex-wrap:wrap; gap:0.35rem;">
+        <h4 class="guide-title" style="margin-bottom:0;">Vídeos 360°, Fotos & Family Day (Estúdio SP)</h4>
+        <span style="background:rgba(16,185,129,0.2); color:var(--accent-emerald); font-size:0.72rem; padding:0.15rem 0.5rem; border-radius:var(--radius-sm); font-weight:700;">PT CONCLUÍDA 12/12</span>
+      </div>
+      <p class="guide-desc">Prova de Togas realizada com sucesso! Acompanhe a liberação dos materiais e o Family Day.</p>
       
       <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
-        <p>• <strong>No Campus (12/12 • ADS às 09h00):</strong> Espaço Multicultural (ao lado da Biblioteca). Profs ADS às 10h00. Até 8 acompanhantes (<strong>4 poses</strong>; crianças até 5 anos não contam). Familiares deixam o local após as fotos; formandos ficam até concluir o roteiro da turma (encerramento geral de todos os 8 cursos previsto para 13h00). <span style="color:var(--accent-rose); font-weight:700;">Proibido pets e bebidas alcoólicas. Sem isenção de estacionamento.</span></p>
-        <p>• <strong>Fotos & Sorteio:</strong> Fotos liberadas em <strong>até 20 dias corridos</strong> (até 01/01/2027). No dia 12/12 haverá o <strong>sorteio do orador</strong> da Colação!</p>
-        <p>• <strong>Family Day (Estúdio SP):</strong> Duração de 1 hora, até 10 familiares + 01 pet (5 fotos digitais tratadas). Rua Silva Jardim, 151 - Bela Vista (POA) • Whats: (51) 98210-0021.</p>
+        <p>• <strong>Vídeos 360° (Já Liberados!):</strong> Baixe antes que expirem (~13/01/2027) pelo link da Revospin abaixo.</p>
+        <p>• <strong>Fotos & Vídeos Oficiais (12/12):</strong> Serão disponibilizados no <strong>Portal do Formando SP</strong> em cerca de <strong>20 dias</strong> (observando o recesso de fim de ano).</p>
+        <p>• <strong>Oradora Oficial (Sorteio 12/12):</strong> <strong>Helena</strong> (Engenharia de Produção).</p>
+        <p>• <strong>Family Day (Estúdio SP):</strong> Ainda dá tempo de agendar! Duração de 1 hora, até 10 familiares + 01 pet (5 fotos digitais tratadas). Rua Silva Jardim, 151 - Bela Vista (POA) • Whats: (51) 98210-0021.</p>
       </div>
 
-      <div style="margin-top: 0.85rem; font-size: 0.8rem; color: var(--text-muted);">
-        <strong style="color:var(--accent-amber);">Regras do Fotógrafo Particular (Oficial 01/12):</strong>
-        <ul style="padding-left:1.2rem; margin-top:0.35rem;">
-          <li>Prioridade absoluta à produtora oficial; fotos particulares <strong>somente nos intervalos</strong>.</li>
-          <li><strong>Proibido</strong> usar cenários ou estúdios da produtora (sala de togas e estúdio são restritos).</li>
-          <li>Não se afaste da turma: se faltar na chamada coletiva, a foto será feita <strong>mesmo sem você</strong>.</li>
-          <li>Barrete/canudo oficial é exclusivo da SP; fotógrafo particular deve levar os seus.</li>
-          <li>Por ser em área pública, podem aparecer transeuntes ao fundo das fotos.</li>
-        </ul>
-      </div>
+      ${links && links.plataforma360 ? `
+        <div style="margin-top:0.85rem;">
+          <a href="${links.plataforma360}" target="_blank" rel="noopener" class="btn-primary" style="width:100%; justify-content:center; font-size:0.82rem;">
+            🎥 Baixar Vídeos Plataforma 360° (Expira ~13/01) ↗
+          </a>
+        </div>
+      ` : ""}
     </div>
 
-    <!-- Guia de Vestimenta & Preparação Oficial (12/12) -->
+    <!-- Convidados da Colação (PPCI) & Dicas Práticas (Estacionamento / Acesso) -->
     <div class="glass-panel guide-card" style="border-color: rgba(245, 158, 11, 0.4); background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, rgba(15,23,42,0.95) 100%);">
       <div class="guide-icon" style="background: rgba(245, 158, 11, 0.2); color: var(--accent-amber);">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path></svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
       </div>
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem;">
-        <h4 class="guide-title" style="color: var(--accent-amber); margin-bottom:0;">Vestimenta, Make & Checklist (12/12)</h4>
-        <span style="background:rgba(245,158,11,0.2); color:var(--accent-amber); font-size:0.75rem; padding:0.15rem 0.5rem; border-radius:var(--radius-sm); font-weight:700;">OFICIAL 01/12</span>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem; flex-wrap:wrap; gap:0.35rem;">
+        <h4 class="guide-title" style="color: var(--accent-amber); margin-bottom:0;">Rumo à Colação de Grau (Março/2027)</h4>
+        <span style="background:rgba(245,158,11,0.2); color:var(--accent-amber); font-size:0.72rem; padding:0.15rem 0.5rem; border-radius:var(--radius-sm); font-weight:700;">ATUALIZADO 17/12</span>
       </div>
-      <p class="guide-desc">Regras do comunicado oficial Unilasalle + SP Produtora para formandos e familiares.</p>
+      <p class="guide-desc">Próximas definições oficiais para o Ensaio Geral (03/03) e a Solenidade (06/03).</p>
 
       <div style="margin-top:0.75rem; font-size:0.85rem; line-height:1.6; color:var(--text-secondary);">
-        <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-cyan); margin-bottom:0.65rem;">
-          <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
-            🎓 Formandos de ADS (Traje & Calçados):
-          </strong>
-          <p style="margin-bottom:0.25rem;">• <strong>Calça, Meias e Sapatos:</strong> Pretos fechados sob a toga (<strong>proibido apenas roupa íntima sob a toga</strong>).</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Camiseta:</strong> Camiseta da turma ou <strong>camiseta preta lisa</strong> para foto sem toga.</p>
-          <p style="margin:0;">• <strong>Salto vs Conforto:</strong> Leve calçado confortável/rasteirinha para deslocamento; coloque salto alto apenas na hora das fotos.</p>
-        </div>
-
         <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-amber); margin-bottom:0.65rem;">
           <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
-            💄 Maquiagem, Penteado & Lanches:
+            🎟️ Convidados na Colação (Sai até 23/12):
           </strong>
-          <p style="margin-bottom:0.25rem;">• <strong>Maquiagem Diurna:</strong> Acabamento fosco, <strong>SEM iluminador em excesso</strong>; evitar tons muito coloridos (levar itens para retoque).</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Penteado:</strong> Abaixo da altura das orelhas, sem grampos/acessórios pontiagudos (conforto com o barrete).</p>
-          <p style="margin:0;">• <strong>Alimentação & Bens:</strong> Leve água e lanche (sem venda no campus). Produtora não se responsabiliza por bens pessoais.</p>
+          <p style="margin:0;">O Setor de Eventos realizará reunião com o espaço e a produtora para liberação do <strong>PPCI</strong>, definindo a capacidade de público e a quantidade exata de convidados por formando até <strong>23/12/2026</strong>.</p>
+        </div>
+
+        <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-cyan); margin-bottom:0.65rem;">
+          <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
+            🌳 Vídeo dos Pais (Árvore Digital — Até 24/01):
+          </strong>
+          <p style="margin:0;">Envie no Portal SP o mosaico horizontal em JPG (até 6 fotos de familiares) + sua foto pessoal para o telão (até 3 imagens) e sua música MP3 na aba <strong>"Enviar Música"</strong>.</p>
         </div>
 
         <div style="background:rgba(0,0,0,0.3); padding:0.75rem; border-radius:var(--radius-sm); border-left:3px solid var(--accent-emerald);">
           <strong style="color:var(--text-primary); font-size:0.88rem; display:block; margin-bottom:0.25rem;">
-            👨‍👩‍👧‍👦 Familiares & Acessibilidade:
+            🅿️ Estacionamento Campus (EstaFácil):
           </strong>
-          <p style="margin-bottom:0.25rem;">• <strong>Estilo Livre:</strong> Até 8 acompanhantes (crianças até 5 anos não contam). 4 poses/combinações.</p>
-          <p style="margin-bottom:0.25rem;">• <strong>Pós-Fotos:</strong> Familiares devem deixar o local após suas fotos; formandos ficam até concluir todas as etapas do roteiro da turma (encerramento geral de todos os cursos previsto para ~13h).</p>
-          <p style="margin:0;">• <strong>Cadeira de Rodas:</strong> Solicitar previamente em <code>eventos@unilasalle.edu.br</code>.</p>
+          <p style="margin:0;">Para cadastrar sua placa como aluno (tarifa unitária ~R$ 9), chame a <strong>EstaFácil UniLaSalle Canoas</strong> no WhatsApp: <strong>(51) 99525-5633</strong>.</p>
         </div>
       </div>
     </div>
@@ -792,29 +796,30 @@ function closeModal() {
    15. UTILITÁRIOS: COPIAR RESUMO WHATSAPP & TOAST
    ========================================================================== */
 window.copyWhatsSummary = function() {
-  const text = `🎓 *PORTAL DA FORMATURA ADS 2026/2 - RESUMO ATUALIZADO (01/12)* 🚀
+  const text = `🎓 *PORTAL DA FORMATURA ADS 2026/2 - RESUMO ATUALIZADO (17/12)* 🚀
 
-📸 *PRÓXIMO MARCO: PROVA DE TOGAS (ADS ABRE O EVENTO!)*
-🗓 Data: Sábado, 12/12/2026
-⏰ Horário ADS: *09h00* (Chegar às *08h45* — 15 min antes!)
-👨‍🏫 Professores ADS (Paraninfo e Homenageada): *10h00*
-⏳ Encerramento geral (todos os 8 cursos): *~13h00* _(ADS fica apenas até concluir o roteiro da turma!)_
-📍 Local: *Espaço Multicultural* (ao lado da Biblioteca — Av. Victor Barreto, 2288, Canoas)
+🎥 *VÍDEOS DA PLATAFORMA 360° JÁ LIBERADOS!*
+⬇️ Link direto: https://gallery.revospin.com/#/d/kNWkiSkoYO
+⚠️ *EXPIRA EM 30 DIAS (~13/01/2027)!* Baixe logo (se não abrir no celular, teste no PC).
+📸 *Fotos & vídeos oficiais da Prova de Togas:* vão para o Portal do Formando SP em ~20 dias (observando recesso).
 
-👔 *VESTIMENTA, MAKE & ORIENTAÇÕES OFICIAIS:*
-• Formandos: calça, meias e sapatos pretos + camiseta preta lisa (se sem camiseta da turma). Proibido apenas roupa íntima sob a toga.
-• Calçados: leve sapato confortável/rasteirinha para deslocamento (salto só nas fotos).
-• Make & Cabelo: chegar pronto! Acabamento fosco, SEM iluminador em excesso; penteado abaixo das orelhas (por causa do barrete).
-• Familiares: até 8 acompanhantes (4 poses; crianças até 5 anos NÃO contam). Saem após suas fotos; formandos ficam até concluir o roteiro da turma.
-• Atenção: levar água e lanche (sem venda no campus); NÃO há isenção de estacionamento; proibido pets e álcool; haverá *sorteio do orador*!
+🎟️ *CONVIDADOS DA COLAÇÃO DE GRAU (PPCI):*
+• Setor de Eventos da Unilasalle divulgará a quantidade oficial por formando *até 23/12/2026*, após reunião de liberação do PPCI.
+🎤 *Oradora oficial sorteada (12/12):* Helena (Engenharia de Produção).
 
-🌳 *VÍDEO DOS FAMILIARES (MODELO ÁRVORE DIGITAL):*
-• Venceu por 21 x 12! O cronograma da SP Produtora para TI+Engenharias NÃO tem cartaz A3 no dia 12/12. Envio das fotos + música MP3 no portal SP até *24/01/2027*.
+🎵 *MÚSICAS & FOTOS NO PORTAL SP (PRAZO: 24/01/2027):*
+• Nova aba *"Enviar Música"* no Portal SP: enviar MP3 individual (até 8MB, 160kbps+), marcar ponto de início no player deixando *1m30s de margem de segurança*.
+• *Novidade:* protocolo Unilasalle confirmou *1 música coletiva de entrada por turma* (vamos definir a de ADS!).
+• Subir também *Foto Pessoal* (até 3 imagens) e *Mosaico Árvore Digital* (até 6 fotos de familiares).
 
-📷 *Fotos da Prova de Toga:* liberadas em até 20 dias corridos!
-🎓 *Colação de Grau:* 06/03/2027 às 15h (Ensaio Geral: 03/03 às 19h)
+📅 *PRÓXIMAS DATAS OFICIAIS:*
+• 23/12/2026 — Divulgação limite de convidados (PPCI)
+• 24/01/2027 — Prazo final Músicas & Fotos (Portal SP)
+• 02/03/2027 — Celebração Ecumênica
+• 03/03/2027 às 19h — Ensaio Geral
+• 06/03/2027 às 15h — *COLAÇÃO DE GRAU!* 🎓
 
-🌐 Acesse o portal oficial e baixe o Comunicado PDF completo:
+🌐 Acesse o portal oficial dos formandos de ADS:
 https://comissao-ads-lasalle2026-2.github.io/Deploy-2026-Formatura/`;
 
   navigator.clipboard.writeText(text).then(() => {

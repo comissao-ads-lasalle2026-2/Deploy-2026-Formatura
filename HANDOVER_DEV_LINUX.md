@@ -1,6 +1,6 @@
 # 🚀 HANDOVER DO PROJETO: PORTAL FORMATURA ADS 2026/2 (UNILASALLE)
 > **Instruções para o Antigravity / Desenvolvedor ao abrir este projeto no Linux**  
-> *Data do Handover: 01 de Dezembro de 2026 (Pós-E-mail Oficial Unilasalle & SP Produtora)*  
+> *Data do Handover: 17 de Dezembro de 2026 (Pós-Prova de Togas & Sincronização WhatsApp 11/12 a 17/12)*  
 > *Branch Principal:* `main`  
 > *Repositório Oficial:* `https://github.com/comissao-ads-lasalle2026-2/Deploy-2026-Formatura.git`  
 > *Deploy em Produção (GitHub Pages):* [https://comissao-ads-lasalle2026-2.github.io/Deploy-2026-Formatura/](https://comissao-ads-lasalle2026-2.github.io/Deploy-2026-Formatura/)
@@ -39,7 +39,7 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 │   │   └── style.css           # Design System completo: Glassmorphism, temas, animações neon e responsividade mobile
 │   └── js/
 │       ├── data.js             # Base oficial estática curada (cronograma ADS, regras de togas, músicas, FAQ, paraninfos)
-│   │   ├── data.json           # Feed dinâmico de avisos extraídos do WhatsApp e e-mails oficiais (atualizado até 01/12)
+│   │   ├── data.json           # Feed dinâmico de avisos extraídos do WhatsApp e e-mails oficiais (atualizado até 17/12)
 │   │   ├── app.js              # Lógica da aplicação (timer regressivo, filtros, checklist, simulador de orçamento, votação com voto único, hash SHA-256)
 │   │   └── arcade.js           # Easter Egg Retrô: Cyber Pinball 2026 e Bomber-ADS com física e Web Audio API
 ├── docs/                       # Central de Documentos Oficiais da Formatura (PDFs públicos livres de PII para download direto)
@@ -58,7 +58,7 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 
 ---
 
-## 📅 4. Calendário Oficial e Status Atualizado (Hoje: 01/12/2026)
+## 📅 4. Calendário Oficial e Status Atualizado (Hoje: 17/12/2026)
 
 1. **APITAÇO OFICIAL DE ADS:**
    - **Status:** **REALIZADO COM SUCESSO EM 16/11/2026**.
@@ -66,44 +66,33 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 
 2. **ENQUETE: VÍDEO DE HOMENAGEM AOS FAMILIARES:**
    - **Status:** **ENCERRADA EM 20/11/2026 (Confirmada em 25/11 pela SP Produtora)**.
-   - **Vencedor Oficial:** **Modelo Árvore Genealógica (100% Digital)** por **21 a 12 votos** na contagem individual da solenidade.
-   - **Nota sobre E-mail de 01/12:** O Comunicado PDF padrão da Unilasalle menciona "cartaz A3" (texto institucional genérico), porém o **Cronograma Oficial da SP Produtora específico para TI + Engenharias** (anexo ao mesmo e-mail) já **NÃO possui etapa de gravação com cartaz**, confirmando o Modelo Árvore Digital (upload até **24/01/2027**).
+   - **Vencedor Oficial:** **Modelo Árvore Genealógica (100% Digital)** por **21 a 12 votos** na contagem individual da solenidade (upload de até 6 fotos em JPG até **24/01/2027**).
 
 3. **EXAME DO ENADE 2026:**
    - **Status:** **REALIZADO EM 29/11/2026**.
 
-4. **PROVA DE TOGAS NO CAMPUS (PRÓXIMO MARCO IMEDIATO — GRADE OFICIAL 01/12):**
-   - **Data:** Sábado, **12/12/2026**, das **09h00 às 13h00** (previsão).
-   - **Local de Encontro:** **Espaço Multicultural** (ao lado da Biblioteca — Av. Victor Barreto, 2288, Centro, Canoas/RS).
-   - **Grade Oficial de Chegada (sem exposição de nomes de alunos por privacidade):**
-     - **09h00 (Chegar 08h45 — 15 min antes):** **ADS (10 formandos)** — Professores ADS chegam às **10h00** *(reforçar convite ao Paraninfo e Homenageada!)*.
-     - **09h30:** Ciência da Computação (6), Gestão da TI (1), Ciência de Dados (2), Eng. Civil (3), Eng. Elétrica (1), Eng. Mecânica (2) — Profs às **10h30**.
-     - **10h00:** Engenharia de Produção (16) + 1 formanda de Administração — Profs às **11h30**.
-     - *Privacidade:* O PDF `12.12.26 - CRONOGRAMA DA PT - TI+ENGENHARIAS.pdf` contém a lista nominal dos formandos e por isso **NÃO foi adicionado à pasta pública `docs/`**; apenas o `Comunicado_Prova_de_Toga_12_12_Unilasalle.pdf` (sem nomes) foi publicado.
-   - **Roteiro Oficial:** Colocação da toga, fotos externas com familiares (4 poses/combinações), fotos individuais (poltrona/estúdio e externas), Teaser, fotos/vídeo da Turma de Toga + Professores, vídeo *Save the Date*, foto de camiseta (opcional, área externa) e **sorteio do orador da Colação de Grau**.
-   - **Vestimenta, Maquiagem, Penteado & Calçados:**
-     - Roupas leves, preferencialmente **calça preta, sapatos e meias pretas** (**proibido usar apenas roupas íntimas sob a toga**).
-     - Sem camiseta da turma personalizada: usar **camiseta preta lisa**.
-     - Calçado confortável/rasteirinha para deslocamento; salto alto apenas na hora das fotos.
-     - Maquiagem diurna com acabamento mais **fosco**, **SEM iluminador em excesso**, evitando tons muito coloridos (chegar pronto; levar itens para retoque).
-     - Penteados feitos **da altura das orelhas para baixo**, sem grampos/piercings/acessórios pontiagudos (conforto com o barrete).
-   - **Familiares, Alimentação, Estacionamento & Regras:**
-     - Até **8 acompanhantes** por formando (**crianças de até 5 anos NÃO contam** no limite). Familiares aguardam na área externa e **devem ir embora após suas fotos**.
-     - **NÃO haverá isenção de tarifa de estacionamento**; **NÃO haverá venda de alimentos/bebidas no campus** (levar água e lanches leves!).
-     - Acessibilidade: solicitar cadeira de rodas previamente via `eventos@unilasalle.edu.br`. Em caso de chuva, o Setor de Eventos confirmará a data.
-     - Participação exige contrato da Colação Presencial assinado e pago. **Proibido pets e bebidas alcoólicas.** Produtora não se responsabiliza por bens pessoais.
-     - **Fotógrafos particulares:** Apenas nos intervalos; proibido usar cenários/estúdios da produtora; se faltar na chamada coletiva, a foto é feita mesmo com ausência.
-   - **Prazo das Fotos:** Disponibilizadas em **até 20 dias corridos** após o evento (previsão: até **01/01/2027**).
+4. **PROVA DE TOGAS NO CAMPUS & PLATAFORMA 360°:**
+   - **Status:** **CONCLUÍDA COM SUCESSO EM 12/12/2026** (Espaço Multicultural — tempo firme sem chuva durante as fotos!).
+   - **Oradora Oficial Sorteada (12/12):** **Helena (Engenharia de Produção)** representará nossa solenidade conjunta (TI + Engenharias) no discurso da Colação de Grau.
+   - **Vídeos da Plataforma Giratória 360° (JÁ LIBERADOS em 14/12):**
+     - Link Revospin: `https://gallery.revospin.com/#/d/kNWkiSkoYO`
+     - **Atenção:** o link **expira em 30 dias (~13/01/2027)**! Alguns colegas relataram dificuldade ao baixar pelo celular (testar no PC) ou vídeos faltando (acionar suporte SP).
+   - **Fotos & Vídeos Oficiais (12/12):** Serão publicados no **Portal do Formando SP** em cerca de **20 dias** *(observando o período de recesso de fim de ano)*.
    - **Family Day no Estúdio SP:** 1 hora de ensaio, até 10 familiares e 1 pet (5 fotos digitais tratadas). Agendamento: `(51) 98210-0021`.
+   - **Estacionamento Campus (EstaFácil UniLaSalle Canoas):** WhatsApp `(51) 99525-5633` (cadastro de placa como aluno, tarifa unitária ~R$ 9).
 
-5. **PRAZO FINAL DE MÍDIAS NO PORTAL DA SP PRODUTORA:**
+5. **DIVULGAÇÃO DE CONVIDADOS DA COLAÇÃO DE GRAU (PRÓXIMO MARCO IMEDIATO):**
+   - **Prazo Oficial (Comunicado Unilasalle de 17/12):** **Até 23/12/2026**.
+   - **Motivo:** Reunião agendada com os responsáveis pelo espaço e a produtora parceira para alinhamento da liberação do **PPCI** (*Plano de Prevenção e Proteção Contra Incêndios*), definindo a capacidade de público e a quantidade exata de convidados por formando.
+
+6. **PRAZO FINAL DE MÍDIAS NO PORTAL DA SP PRODUTORA:**
    - **Data Limite:** **24/01/2027**.
-   - **Música MP3:** Até 8MB, 160kbps+, marcando ponto de corte de 30s.
-   - **Foto Pessoal & Mosaico do Vídeo dos Pais:** Upload no portal do formando.
-   - **Aviso Importante:** Desconsiderar qualquer valor de R$ 0,01 exibido no auto-cadastro do portal da SP Produtora.
+   - **Nova Aba `"Enviar Música"` (Comunicado 16/12):** Enviar MP3 individual (até 8MB, 160kbps+), selecionar início no mini player (`▶️`) e confirmar (`⏰✅`), deixando **pelo menos 1m30s de margem de segurança**. Sem palavras impróprias, política, bebidas/ilícitos ou hino de time.
+   - **Música Coletiva por Turma (Novidade 16/12):** Confirmado pelo protocolo da Unilasalle que teremos **UMA música de entrada exclusiva por turma** (a comissão de ADS alinhará a escolha com os formandos!).
+   - **Foto Pessoal & Mosaico Árvore Digital:** Upload no portal do formando. Desconsiderar qualquer cobrança de R$ 0,01 no sistema.
 
-6. **COLAÇÃO DE GRAU PRESENCIAL:**
-   - **Data:** **06/03/2027 às 15h00** (Celebração Ecumênica: 02/03; Ensaio Geral: 03/03 às 19h00).
+7. **COLAÇÃO DE GRAU PRESENCIAL:**
+   - **Data:** **06/03/2027 às 15h00** (Celebração Ecumênica: **02/03**; Ensaio Geral: **03/03 às 19h00**).
    - **Pacote:** Standard com Quadro (R$ 1.200,00).
 
 ---

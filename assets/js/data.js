@@ -11,9 +11,9 @@ const GRADUATION_DATA = {
     semestre: "2026/2",
     grupoWhats: "TI + ENGENHARIAS 2026/2 - standart com quadro",
     pacoteEscolhido: "Standard com Quadro (R$ 1.200,00)",
-    ultimaAtualizacao: "01/12/2026 às 17:40 (E-mail Oficial Unilasalle & SP Produtora)",
-    contagemRegressivaAlvo: "2026-12-12T09:00:00-03:00", // Próximo evento crítico: Prova de Togas Oficial (Turma ADS às 09h)
-    contagemRegressivaTitulo: "Contagem Regressiva: Prova de Togas ADS — Espaço Multicultural (12/12 às 09h)",
+    ultimaAtualizacao: "17/12/2026 às 11:55 (WhatsApp Oficial 11/12 a 17/12)",
+    contagemRegressivaAlvo: "2026-12-23T18:00:00-03:00", // Próximo marco: Divulgação de Convidados da Colação (PPCI) até 23/12
+    contagemRegressivaTitulo: "Contagem Regressiva: Divulgação de Convidados da Colação (PPCI — Até 23/12)",
     
     // Conexão oficial com a Planilha de Votações no Google Drive (Google Apps Script)
     // Audita voto único por matrícula e consolida o placar em tempo real:
@@ -24,47 +24,48 @@ const GRADUATION_DATA = {
       autoCadastroTurma: "http://sistema.spprod.com.br/sign/208497d70e1dd38156edd7249f9e70001ade853d",
       login: "http://sistema.spprod.com.br",
       criarConta: "http://sistema.spprod.com.br/signup",
-      instagram: "https://instagram.com/sp.produtorars"
+      instagram: "https://instagram.com/sp.produtorars",
+      plataforma360: "https://gallery.revospin.com/#/d/kNWkiSkoYO"
     }
   },
 
   // Alertas urgentes exibidos no topo da página
   avisosUrgentes: [
     {
-      id: "urgente-togas",
-      tipo: "warning", // danger, warning, info
-      badge: "GRADE OFICIAL DIVULGADA • 12/12",
-      titulo: "ADS Abre a Prova de Togas às 09h00 no Espaço Multicultural (Chegar 08h45)",
-      descricao: "Confirmado no e-mail oficial de 01/12! ADS (10 formandos) inicia às 09h00 (chegar às 08h45), com professores de ADS às 10h00. Os formandos ficam até concluir o roteiro da turma (13h00 é o fim geral de todos os 8 cursos). Local: Espaço Multicultural (ao lado da Biblioteca). Leve água/lanches e atenção: não há isenção de estacionamento.",
+      id: "urgente-360-videos",
+      tipo: "danger", // danger, warning, info
+      badge: "BAIXE AGORA • EXPIRA EM ~13/01/2027",
+      titulo: "Vídeos da Plataforma 360° da Prova de Togas Já Estão Liberados!",
+      descricao: "A SP Produtora liberou em 14/12 o link exclusivo da Plataforma Giratória 360° da Prova de Togas (expira em 30 dias!). Já as fotos e vídeos oficiais serão publicados no Portal do Formando em cerca de 20 dias (observando o recesso de fim de ano).",
+      linkAcao: "https://gallery.revospin.com/#/d/kNWkiSkoYO",
+      textoAcao: "Baixar Vídeos 360° ↗"
+    },
+    {
+      id: "aviso-convidados-ppci",
+      tipo: "warning",
+      badge: "UNILASALLE • ATÉ 23/12/2026",
+      titulo: "Quantidade de Convidados da Colação de Grau Sai Até 23/12 (Liberação PPCI)",
+      descricao: "O Setor de Eventos informou em 17/12 que haverá reunião com o espaço e a produtora para alinhamento do Plano de Prevenção e Proteção Contra Incêndios (PPCI), definindo a capacidade de público e o limite oficial de convidados por formando até 23/12.",
+      linkAcao: "#mural",
+      textoAcao: "Ler Comunicado"
+    },
+    {
+      id: "aviso-enviar-musica",
+      tipo: "info",
+      badge: "PORTAL SP • PRAZO 24/01/2027",
+      titulo: "Nova Aba 'Enviar Música' no Portal SP + 1 Música de Entrada Exclusiva por Turma!",
+      descricao: "A SP Produtora habilitará a aba 'Enviar Música' para upload do MP3 individual (até 8MB, 160kbps+, deixar 1m30s de margem de segurança). Protocolo Unilasalle confirmado: cada turma terá sua própria música coletiva de entrada (ADS escolherá a sua com a comissão!).",
       linkAcao: "#midia",
-      textoAcao: "Ver Cronograma & Regras"
-    },
-    {
-      id: "vitoria-arvore",
-      tipo: "info",
-      badge: "ESCLARECIMENTO • CARTAZ A3 vs ÁRVORE",
-      titulo: "Atenção ao E-mail Padrão da Unilasalle: Nossa Turma Usa Modelo Árvore (Digital)!",
-      descricao: "O texto padrão da Unilasalle menciona cartaz A3, mas o Cronograma Oficial da SP Produtora para TI + Engenharias (anexo ao mesmo e-mail) já NÃO prevê gravação com cartaz, confirmando a vitória do Modelo Árvore (21 x 12). Fotos digitais são enviadas no portal até 24/01/2027.",
-      linkAcao: "#votacao",
-      textoAcao: "Entender a Decisão"
-    },
-    {
-      id: "aviso-sistema-sp",
-      tipo: "info",
-      badge: "PRAZO & CONTRATO • PROVA DE TOGA",
-      titulo: "Contrato Quitado Obrigatório + Fotos Entregues em Até 20 Dias Corridos",
-      descricao: "Somente formandos com contrato da Colação Presencial assinado e pago podem participar no dia 12/12. Desconsidere cobranças de R$ 0,01 no portal SP. As fotos oficiais da Prova de Toga serão liberadas em até 20 dias corridos após o evento.",
-      linkAcao: "#documentos",
-      textoAcao: "Baixar Comunicado PDF"
+      textoAcao: "Ver Regras de Música"
     }
   ],
 
   // Destaques e estatísticas rápidas
   estatisticas: [
-    { label: "Horário ADS (12/12)", valor: "09h00 (Chegar 08h45)", detalhe: "Profs ADS: 10h • Fim geral: ~13h" },
-    { label: "Local de Encontro", valor: "Espaço Multicultural", detalhe: "Ao lado da Biblioteca" },
-    { label: "Vídeo Homenagem", valor: "Árvore Digital", detalhe: "Sem cartaz A3 no dia 12/12" },
-    { label: "Colação de Grau", valor: "06/03 às 15h", detalhe: "Ensaio: 03/03 às 19h" }
+    { label: "Vídeos 360° (12/12)", valor: "Já Liberados!", detalhe: "Link expira em ~13/01/2027" },
+    { label: "Convidados Colação", valor: "Sai até 23/12", detalhe: "Aguardando liberação PPCI" },
+    { label: "Músicas & Fotos SP", valor: "Até 24/01/2027", detalhe: "Aba 'Enviar Música' + Árvore" },
+    { label: "Colação de Grau", valor: "06/03 às 15h", detalhe: "Ensaio: 03/03 • Oradora definida" }
   ],
 
   // Esteira de Marcos Consecutivos Automáticos (O relógio e os descritivos transitam sozinhos cronologicamente)
@@ -91,16 +92,34 @@ const GRADUATION_DATA = {
       id: "prova-togas",
       titulo: "Contagem Regressiva: Prova de Togas ADS — Espaço Multicultural (12/12 às 09h)",
       dataAlvo: "2026-12-12T09:00:00-03:00",
-      descricao: "Turma ADS (10 formandos) abre às 09h00 (chegar 08h45) no Espaço Multicultural (ao lado da Biblioteca). Professores de ADS às 10h00. Até 8 familiares (crianças até 5 anos não contam). Formandos ficam até concluir o roteiro da turma (fim geral de todos os cursos: ~13h00).",
+      descricao: "Prova de Togas realizada com sucesso no dia 12/12 no campus Unilasalle!",
       estatisticaValor: "Prova de Togas ADS",
-      estatisticaDetalhe: "12/12 às 09h (Chegar 08h45)",
+      estatisticaDetalhe: "Concluída em 12/12",
+      linkAcao: "#midia"
+    },
+    {
+      id: "convidados-ppci",
+      titulo: "Contagem Regressiva: Divulgação de Convidados da Colação (PPCI — Até 23/12)",
+      dataAlvo: "2026-12-23T18:00:00-03:00",
+      descricao: "O Setor de Eventos da Unilasalle divulgará oficialmente até 23/12 a quantidade de convidados por formando na Colação de Grau após a liberação do PPCI.",
+      estatisticaValor: "Convidados (PPCI)",
+      estatisticaDetalhe: "Divulgação até 23/12",
+      linkAcao: "#mural"
+    },
+    {
+      id: "expiracao-360",
+      titulo: "Contagem Regressiva: Expiração do Link da Plataforma 360° (~13/01 às 23h59)",
+      dataAlvo: "2027-01-13T23:59:59-03:00",
+      descricao: "Últimos dias para baixar seus vídeos da plataforma giratória 360° da Prova de Togas! O link da Revospin (enviado em 14/12) expira em 30 dias.",
+      estatisticaValor: "Vídeos 360°",
+      estatisticaDetalhe: "Expira em ~13/01/2027",
       linkAcao: "#midia"
     },
     {
       id: "upload-midia",
       titulo: "Contagem Regressiva: Prazo de Músicas e Fotos na SP Produtora (24/01 às 23h59)",
       dataAlvo: "2027-01-24T23:59:59-03:00",
-      descricao: "Envio obrigatório no Portal do Formando da SP Produtora: MP3 da sua música de entrada individual (cortada em 30s) e sua foto pessoal para o telão.",
+      descricao: "Envio obrigatório no Portal do Formando da SP Produtora: música individual MP3 (aba 'Enviar Música', 1m30s de margem), foto pessoal para o telão e mosaico Árvore Digital (até 6 fotos).",
       estatisticaValor: "Músicas & Fotos SP",
       estatisticaDetalhe: "Até 24/01/2027",
       linkAcao: "#midia"
@@ -179,33 +198,43 @@ const GRADUATION_DATA = {
     },
     {
       id: 6,
-      titulo: "Prova de Togas Oficial (Turma ADS abre às 09h00)",
+      titulo: "Prova de Togas Oficial & Sorteio da Oradora",
       data: "12/12/2026",
-      hora: "ADS às 09:00 (Chegar 08:45) • Fim geral dos 8 cursos: ~13:00",
+      hora: "Realizada com sucesso (09h às 13h)",
+      status: "concluido",
+      badge: "Concluído (12/12)",
+      resumo: "Realizada com sucesso no Espaço Multicultural! Fotos individuais, com familiares, turma de toga e plataforma 360° concluídas sem chuva. Sorteio oficial realizado: Oradora da Solenidade será Helena (Engenharia de Produção).",
+      focoAds: true
+    },
+    {
+      id: 6.2,
+      titulo: "Divulgação Oficial de Convidados da Colação (PPCI)",
+      data: "Até 23/12/2026",
+      hora: "Comunicado Setor de Eventos",
       status: "atual",
-      badge: "PRÓXIMO MARCO • 12/12",
-      resumo: "Local: Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288). ADS (10 formandos) entra às 09h00; Professores ADS às 10h00. Inclui fotos individuais, com até 8 familiares (4 poses; crianças até 5 anos não contam), teaser, save the date, foto de turma e sorteio do orador! Levar água/lanche; não há isenção de estacionamento.",
+      badge: "PRÓXIMO MARCO • 23/12",
+      resumo: "A Unilasalle se reunirá com os responsáveis pelo espaço e a produtora para alinhamento do PPCI (Plano de Prevenção e Proteção Contra Incêndios), definindo a quantidade oficial de convidados permitida por formando na Colação de Grau.",
       focoAds: true
     },
     {
       id: 6.5,
-      titulo: "Disponibilização das Fotos da Prova de Togas",
-      data: "Até 01/01/2027",
-      hora: "Até 20 dias corridos após 12/12",
-      status: "futuro",
-      badge: "Prazo Oficial SP",
-      resumo: "Conforme comunicado oficial da Unilasalle (01/12), as fotos da Prova de Toga serão disponibilizadas em até 20 dias corridos após a realização do evento.",
+      titulo: "Fotos da Prova de Togas no Portal SP + Prazo Vídeos 360°",
+      data: "Previsão ~20 dias (c/ recesso) • 360° até ~13/01",
+      hora: "Baixar 360° antes de expirar!",
+      status: "atual",
+      badge: "Ação Necessária",
+      resumo: "Os vídeos da Plataforma Giratória 360° JÁ estão liberados (link Revospin enviado em 14/12 — expira em 30 dias!). Já as fotos e vídeos oficiais serão disponibilizados no Portal do Formando SP em cerca de 20 dias (observando o recesso de fim de ano).",
       focoAds: true
     },
     {
       id: 7,
-      titulo: "Prazo Final: Upload de Fotos e Músicas",
+      titulo: "Prazo Final: Upload de Músicas ('Enviar Música') e Fotos (Árvore Digital)",
       data: "24/01/2027",
       hora: "23:59",
       status: "futuro",
       badge: "Prazo Crítico",
-      resumo: "Envio obrigatório no Portal da SP Produtora da música de entrada individual (MP3) e foto pessoal para o telão.",
-      focoAds: false
+      resumo: "Envio obrigatório no Portal da SP Produtora: música individual MP3 (nova aba 'Enviar Música', até 8MB, 160kbps+, 1m30s de margem), foto pessoal para o telão e mosaico Árvore Digital (até 6 fotos). Também definiremos a música coletiva de entrada exclusiva da turma de ADS!",
+      focoAds: true
     },
     {
       id: 8,
@@ -326,7 +355,7 @@ const GRADUATION_DATA = {
       tamanhoMaximo: "8 MB",
       qualidadeRecomendada: "160 kbps ou superior",
       tempoAparecimento: "Aproximadamente 30 segundos ao ser chamado ao palco",
-      configuracao: "O formando faz upload do MP3 no portal e utiliza o mini player interno para marcar o minuto/segundo exato de início da música. Deixar pelo menos 1m30s de margem de segurança restante.",
+      configuracao: "Será habilitada no Portal do Formando SP a aba 'Enviar Música'. Faça upload do MP3, marque o início exato no mini player (▶️) e confirme (⏰✅), deixando pelo menos 1 minuto e meio de margem de segurança restante. Ouça o arquivo antes de subir para garantir boa qualidade sem ruídos!",
       proibicoes: [
         "Letras com palavras impróprias ou de baixo calão",
         "Apologia a bebidas alcoólicas, substâncias ilícitas ou crimes",
@@ -341,10 +370,10 @@ const GRADUATION_DATA = {
       restricoes: "EVITAR rigorosamente roupas de banho/praia e exposição explícita de bebidas alcoólicas, pois a imagem é projetada em alta definição no telão da cerimônia solene."
     },
     musicasColetivas: {
-      descricao: "A comissão de formatura deve enviar à produtora links do YouTube para:",
+      descricao: "Protocolo confirmado em 16/12 pela SP Produtora — teremos UMA música de entrada por turma (alinhada com a comissão de ADS) + músicas da solenidade:",
       itens: [
-        "1. Música da entrada geral das turmas na solenidade",
-        "2. Música de fundo para o vídeo de homenagem aos familiares",
+        "1. Música de entrada exclusiva da turma de ADS (definida pela comissão/turma)",
+        "2. Música de fundo para o vídeo de homenagem aos familiares (Modelo Árvore)",
         "3. Música animada para a tradicional jogada do chapéu (encerramento)"
       ]
     }
@@ -452,6 +481,50 @@ const GRADUATION_DATA = {
 
   // Feed de Atualizações (extraído do chat do WhatsApp e e-mails oficiais com contexto e data)
   atualizacoesMural: [
+    {
+      id: "att-1712-convidados-ppci",
+      data: "17/12/2026",
+      hora: "09:23",
+      autor: "Setor de Eventos Unilasalle",
+      tag: "Unilasalle",
+      titulo: "Quantidade de Convidados da Colação de Grau será divulgada até 23/12 (PPCI)",
+      conteudo: "O Setor de Eventos comunicou oficialmente que haverá reunião com os responsáveis pelo espaço e com a produtora parceira para alinhamento da liberação do Plano de Prevenção e Proteção Contra Incêndios (PPCI). Essa etapa define a capacidade de público e a quantidade exata de convidados permitida por formando na Colação de Grau, a ser informada até 23/12/2026.",
+      linkWhats: "#cronograma",
+      relevanteAds: true
+    },
+    {
+      id: "att-1612-enviar-musica",
+      data: "16/12/2026",
+      hora: "15:27",
+      autor: "SP Produtora",
+      tag: "Produtora",
+      titulo: "Nova Aba 'Enviar Música' no Portal SP + Uma Música de Entrada Exclusiva por Turma!",
+      conteudo: "A SP Produtora informou que será habilitada no Portal do Formando a aba 'Enviar Música' para upload do MP3 individual (até 8MB, 160kbps+, marcando o ponto de início no player com 1m30s de margem de segurança — sem palavras impróprias, política, bebidas ou hino de time). Novidade de protocolo: conforme a Unilasalle, teremos UMA música coletiva de entrada por turma (alinhada pela comissão de ADS).",
+      linkWhats: "#midia",
+      relevanteAds: true
+    },
+    {
+      id: "att-1412-videos-360",
+      data: "14/12/2026",
+      hora: "15:22",
+      autor: "Paola (SP Produtora)",
+      tag: "ADS Exclusivo",
+      titulo: "Vídeos da Plataforma 360° da Prova de Togas Liberados! (Link expira em 30 dias)",
+      conteudo: "Já está disponível a galeria da Plataforma Giratória 360° da Prova de Togas (12/12): https://gallery.revospin.com/#/d/kNWkiSkoYO — ATENÇÃO: o link expira em 30 dias (~13/01/2027)! Já as fotos e vídeos oficiais serão disponibilizados no Portal do Formando SP em cerca de 20 dias (observando o recesso de fim de ano). Caso tenha dificuldade ao abrir no celular ou falte algum vídeo, teste baixar no computador ou acione o suporte da SP.",
+      linkWhats: "https://gallery.revospin.com/#/d/kNWkiSkoYO",
+      relevanteAds: true
+    },
+    {
+      id: "att-1212-oradora-sorteio",
+      data: "12/12/2026",
+      hora: "11:15",
+      autor: "Setor de Eventos Unilasalle",
+      tag: "Unilasalle",
+      titulo: "Prova de Togas Concluída com Sucesso & Oradora Oficial Sorteada!",
+      conteudo: "A Prova de Togas aconteceu com sucesso no sábado 12/12 sem chuva durante as fotos! O Setor de Eventos realizou o sorteio oficial da oradora da solenidade conjunta (TI + Engenharias): Helena (Engenharia de Produção) fará o discurso oficial na Colação de Grau em 06/03/2027.",
+      linkWhats: "#cronograma",
+      relevanteAds: true
+    },
     {
       id: "att-0112-email-oficial-pt",
       data: "01/12/2026",
@@ -644,6 +717,22 @@ const GRADUATION_DATA = {
   // Perguntas Frequentes (FAQ)
   faq: [
     {
+      pergunta: "Onde baixo os vídeos da Plataforma 360° e quando saem as fotos oficiais da Prova de Togas?",
+      resposta: "Os vídeos da Plataforma Giratória 360° (12/12) já estão liberados no link exclusivo https://gallery.revospin.com/#/d/kNWkiSkoYO — ATENÇÃO: o link expira em 30 dias (~13/01/2027)! Se o arquivo não abrir no celular, tente baixar pelo navegador no computador ou fale com o suporte da SP Produtora caso falte algum vídeo. Já as fotos e vídeos oficiais da Prova de Togas serão disponibilizados diretamente no Portal do Formando da SP Produtora em cerca de 20 dias (observando o período de recesso de fim de ano)."
+    },
+    {
+      pergunta: "Quantos convidados cada formando poderá levar na Colação de Grau (06/03/2027)?",
+      resposta: "Conforme comunicado oficial do Setor de Eventos da Unilasalle (17/12/2026), o limite exato de convidados por formando será divulgado até o dia 23/12/2026, após reunião com os responsáveis pelo espaço e a produtora parceira para liberação do Plano de Prevenção e Proteção Contra Incêndios (PPCI)."
+    },
+    {
+      pergunta: "Quem foi sorteado(a) como Orador(a) oficial da nossa solenidade?",
+      resposta: "No sorteio realizado pelo Setor de Eventos durante a Prova de Togas (12/12), a oradora oficial escolhida para representar todas as turmas da solenidade (TI + Engenharias) foi Helena (Engenharia de Produção)."
+    },
+    {
+      pergunta: "Como funciona a nova aba 'Enviar Música' e a música coletiva de entrada da turma?",
+      resposta: "A SP Produtora habilitará no Portal do Formando a aba 'Enviar Música'. Cada aluno deve enviar sua música individual em MP3 (até 8MB, qualidade 160kbps+), selecionar o ponto de início no mini player (▶️) e confirmar (⏰✅), deixando pelo menos 1m30s de margem de segurança no restante do arquivo (prazo: 24/01/2027). Além disso, foi confirmado em 16/12 que, pelo protocolo da Unilasalle, teremos UMA música coletiva de entrada exclusiva por turma (a comissão de ADS alinhará a escolha com os colegas!)."
+    },
+    {
       pergunta: "Qual o horário exato de ADS e precisamos ficar até as 13h00?",
       resposta: "ADS é a primeira turma do dia! Os 10 formandos de ADS iniciam pontualmente às 09h00 (chegar às 08h45) no Espaço Multicultural (ao lado da Biblioteca — Av. Victor Barreto, 2288, Centro, Canoas/RS) e os professores de ADS chegam às 10h00. O horário de 13h00 que consta no PDF da SP Produtora é a previsão de encerramento GERAL de todos os 8 cursos juntos (Eng. de Produção só começa às 10h com professores às 11h30). Os formandos de ADS não saem junto com os familiares após a 1ª etapa, mas permanecem apenas até concluir todas as etapas do roteiro da turma (tendendo a encerrar antes das 13h, salvo necessidade no sorteio do orador). Atenção: NÃO haverá isenção de tarifa de estacionamento."
     },
@@ -750,6 +839,15 @@ const GRADUATION_DATA = {
       whatsappFormatado: "@sp.produtorars",
       tipo: "web",
       tag: "Redes Sociais"
+    },
+    {
+      nome: "EstaFácil UniLaSalle Canoas (Estacionamento)",
+      papel: "Cadastro de placa como aluno e informações de tarifa unitária (~R$ 9) no campus",
+      whatsapp: "+5551995255633",
+      whatsappFormatado: "(51) 99525-5633",
+      horario: "Atendimento via WhatsApp",
+      link: "https://wa.me/5551995255633",
+      tag: "Campus"
     },
     {
       nome: "Portal CASA Unilasalle",

@@ -52,17 +52,17 @@ A aplicação foi desenvolvida seguindo o modelo de **Static Web App** desacopla
 
 | Módulo | Descrição e Implementação |
 | :--- | :--- |
-| **Contagem Regressiva Automática** | Esteira cronológica de marcos em tempo real. Atualmente apontando para a **Prova de Togas ADS em 12/12/2026 às 09h00** (chegar às 08h45 no Espaço Multicultural), avançando automaticamente para envio de mídias (24/01), ensaio geral (03/03) e colação (06/03/2027). |
+| **Contagem Regressiva Automática** | Esteira cronológica de marcos em tempo real. Atualmente apontando para a **Divulgação de Convidados da Colação (PPCI — até 23/12/2026)**, avançando automaticamente para expiração dos vídeos 360° (~13/01), envio de mídias (24/01), ensaio geral (03/03) e colação (06/03/2027). |
 | **Filtro ADS vs. Visão Geral** | Toggle comutador que filtra a linha do tempo entre eventos exclusivos de ADS e o cronograma geral conjunto de todas as Engenharias/TI. |
-| **Painel Oficial da Prova de Togas (12/12)** | Grade oficial divulgada em 01/12 (**ADS abre às 09h00**, professores às 10h00, término previsto 13h00 no Espaço Multicultural), roteiro completo das 8 etapas (incluindo sorteio do orador), regras de vestimenta, maquiagem diurna/penteado, familiares (até 8 acompanhantes, 4 poses, crianças até 5 anos isentas), estacionamento, alimentação e fotógrafos particulares. |
+| **Painel Pós-Prova de Togas (Atualizado 17/12)** | Prova de Togas concluída em 12/12! Destaque direto para download dos **Vídeos da Plataforma 360°** (Revospin — expira em 30 dias, ~13/01/2027), previsão das fotos oficiais no Portal SP (~20 dias com recesso), definição da Oradora (**Helena — Eng. de Produção**), prazo de convidados da Colação (**PPCI até 23/12**) e nova aba **"Enviar Música"**. |
 | **Central de Documentos Oficiais (`docs/`)** | Área de download direto para comunicados e guias oficiais em PDF livres de dados pessoais (Comunicado da Prova de Toga Unilasalle 01/12, Guia SP Produtora/Family Day e Orientações do Apitaço). |
-| **Vídeo dos Familiares (Resultado Homologado)** | Enquete encerrada e homologada pela SP Produtora: **Modelo Árvore Genealógica (100% Digital)** venceu por **21 x 12 votos**. Inclui vídeos de exemplo no Vimeo e nota de esclarecimento diferenciando o texto padrão do e-mail da Unilasalle do cronograma real da SP Produtora (sem cartaz A3 no dia 12/12). |
+| **Vídeo dos Familiares (Resultado Homologado)** | Enquete encerrada e homologada pela SP Produtora: **Modelo Árvore Genealógica (100% Digital)** venceu por **21 x 12 votos** (upload no portal até 24/01/2027). |
 | **Apitaço de ADS (Concluído em 16/11)** | Registro oficial dos homenageados de ADS (**Prof. Mozart Lemos de Siqueira** — Paraninfo, e **Tutora Priscila Gonçalves** — Homenageada) e orientações da celebração realizada na Sala Google. |
-| **Guia de Mídias (Portal SP — Até 24/01/2027)** | Link de auto-cadastro oficial da turma, aviso para desconsiderar cobranças de R$ 0,01, instruções para upload de fotos pessoais, mosaico Árvore Digital e músicas de entrada (MP3 até 8MB, 160kbps+, corte de 30s) + regras do Family Day no Estúdio SP. |
-| **Mural Filtrável (WhatsApp & E-mails)** | Feed de comunicados oficiais categorizado por tags (`ADS Exclusivo`, `Produtora`, `Unilasalle`, `Votação` e `Financeiro`), sincronizado até **01/12/2026**. |
-| **Busca Instantânea** | Campo de busca por texto em tempo real para localizar rapidamente tópicos como *"toga"*, *"maquiagem"*, *"estacionamento"*, *"boleto"*, *"reprovação"*, etc. |
-| **Botão Copiar Resumo Whats** | Gera e copia para a área de transferência uma mensagem atualizada (01/12) com horários, local e regras da Prova de Togas pronta para colar no grupo da turma. |
-| **FAQ & Contatos** | Respostas atualizadas (horário ADS, esclarecimento Cartaz vs. Árvore, vestimenta/make, prazo de 20 dias das fotos, acessibilidade `eventos@unilasalle.edu.br`, reprovações/créditos) e links diretos de WhatsApp (Eventos, Suporte SP, Financeiro SP, Estúdio Family Day e CASA). |
+| **Guia de Mídias (Portal SP — Até 24/01/2027)** | Link de auto-cadastro oficial da turma, aviso para desconsiderar cobranças de R$ 0,01, instruções da nova aba **"Enviar Música"** (MP3 até 8MB, 160kbps+, 1m30s de margem) + **1 música coletiva de entrada exclusiva por turma** (confirmado em 16/12), foto pessoal, Árvore Digital e Family Day no Estúdio SP. |
+| **Mural Filtrável (WhatsApp & E-mails)** | Feed de comunicados oficiais categorizado por tags (`ADS Exclusivo`, `Produtora`, `Unilasalle`, `Votação` e `Financeiro`), sincronizado até **17/12/2026**. |
+| **Busca Instantânea** | Campo de busca por texto em tempo real para localizar rapidamente tópicos como *"360"*, *"PPCI"*, *"música"*, *"boleto"*, *"reprovação"*, etc. |
+| **Botão Copiar Resumo Whats** | Gera e copia para a área de transferência uma mensagem atualizada (17/12) com link dos vídeos 360°, prazo PPCI (23/12) e regras de envio de músicas/fotos (24/01) pronta para colar no grupo da turma. |
+| **FAQ & Contatos** | Respostas atualizadas (vídeos 360°, fotos oficiais com recesso, convidados PPCI até 23/12, oradora sorteada, aba Enviar Música, reprovações/créditos) e links diretos de WhatsApp (Eventos, Suporte SP, Financeiro SP, Estúdio Family Day, EstaFácil Estacionamento e CASA). |
 | **Painel Restrito da Comissão (Moderador)** | Área protegida por hash **SHA-256** exclusiva para a comissão e moderadores, contendo instruções e comandos de atualização e deploy, totalmente oculta para visitantes comuns. |
 | **Motor Multi-Temas (5 Paletas)** | Seletor interativo com 5 temas visuais: *Cyber ADS (Tech)*, *Matrix Dev (Verde)*, *Royal Navy & Gold (Gala)*, *Synthwave AI (Púrpura)* e *Minimal Acadêmico (Claro)*. |
 | **Checklist do Formando** | Lista interativa de tarefas pessoais com barra de progresso em tempo real, persistida no `localStorage` do celular de cada aluno. |
@@ -74,7 +74,7 @@ A aplicação foi desenvolvida seguindo o modelo de **Static Web App** desacopla
 
 ### 💡 Guia de Handover para Continuação no Linux
 Para dar continuidade ao desenvolvimento neste projeto a partir de qualquer notebook Linux, consulte o arquivo detalhado:  
-👉 **[HANDOVER_DEV_LINUX.md](HANDOVER_DEV_LINUX.md)** com arquitetura, diretrizes de privacidade, calendário atualizado até **01/12/2026**, comandos locais e roadmap de tarefas.
+👉 **[HANDOVER_DEV_LINUX.md](HANDOVER_DEV_LINUX.md)** com arquitetura, diretrizes de privacidade, calendário atualizado até **17/12/2026**, comandos locais e roadmap de tarefas.
 
 ---
 
@@ -108,8 +108,8 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 │   ├── css/
 │   │   └── style.css           # Estilos completos: Glassmorphism, 5 temas e responsividade mobile
 │   └── js/
-│       ├── data.js             # Base oficial estática com diretrizes de ADS, grade 12/12 e FAQ
-│       ├── data.json           # Feed sincronizado com avisos do WhatsApp e e-mails oficiais (até 01/12)
+│       ├── data.js             # Base oficial estática com diretrizes de ADS, 360°, PPCI, músicas e FAQ
+│       ├── data.json           # Feed sincronizado com avisos do WhatsApp e e-mails oficiais (até 17/12)
 │       ├── app.js              # Lógica da aplicação (timer, busca, filtros, documentos, resumo Whats, modal)
 │       └── arcade.js           # Fliperama Retrô: Cyber Pinball 2026 e Bomber-ADS com Web Audio API
 ├── docs/                       # Central de Documentos Oficiais (PDFs públicos sem dados pessoais de alunos)
@@ -122,7 +122,7 @@ PORTAL INFORMACOES FORMATURA (ADS)/
 │   └── google_apps_script.js   # Script para Web App do Google Apps Script (votações em planilha)
 ├── Whats exportado/            # [IGNORADO NO GIT] Armazenamento dos históricos brutos exportados do WhatsApp
 ├── .gitignore                  # Arquivos ignorados pelo controle de versão
-├── HANDOVER_DEV_LINUX.md       # Guia completo de handover para desenvolvimento no Linux (atualizado 01/12)
+├── HANDOVER_DEV_LINUX.md       # Guia completo de handover para desenvolvimento no Linux (atualizado 17/12)
 └── README.md                   # Esta documentação
 ```
 
